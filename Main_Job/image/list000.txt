@@ -1,0 +1,4 @@
+1Cyan
+2Magenta
+3.Yellow
+4.Black2

@@ -1,0 +1,787 @@
+name|hex_code|base_color1|percent_color1|base_color2|percent_color2|base_color3|percent_color3
+106|#FCE85D|Yellow|12.5|Warm Red|0.2|Trans.White|87.3
+107|#FDE724|Yellow|24.9|Warm Red|0.4|Trans.White|74.7
+108|#F9DA00|Yellow|49.6|Warm Red|0.8|Trans.White|49.6
+110|#DBB216|Yellow|97.0|Warm Red|1.5|Black|1.5
+111|#B69920|Yellow|92.8|Warm Red|1.4|Black|5.8
+112|#A48C1A|Yellow|87.6|Warm Red|1.4|Black|11.0
+113|#FAE34E|Yellow|12.4|Warm Red|0.4|Trans.White|87.2
+114|#F9DE45|Yellow|24.8|Warm Red|0.8|Trans.White|74.4
+115|#F8DB46|Yellow|49.2|Warm Red|1.6|Trans.White|49.2
+117|#CDA31F|Yellow|94.2|Warm Red|2.9|Black|2.9
+118|#B48F1F|Yellow|91.4|Warm Red|2.9|Black|5.7
+119|#937F20|Yellow|78.1|Warm Red|2.4|Black|19.5
+120|#F7DD76|Yellow|11.7|Warm Red|0.8|Trans.White|87.5
+121|#F6D86F|Yellow|23.4|Warm Red|1.6|Trans.White|75.0
+122|#F5D258|Yellow|46.9|Warm Red|3.1|Trans.White|50.0
+124|#EDB220|Yellow|92.3|Warm Red|6.2|Black|1.5
+125|#BB9121|Yellow|88.2|Warm Red|5.9|Black|5.9
+126|#A7861D|Yellow|83.3|Warm Red|5.6|Black|11.1
+127|#FAE17B|Yellow|5.9|Rubine Red|0.4|Trans.White|93.7
+128|#F8D962|Yellow|11.7|Rubine Red|0.8|Trans.White|87.5
+129|#F6D15A|Yellow|46.9|Rubine Red|3.1|Trans.White|50.0
+131|#D0941F|Yellow|92.3|Rubine Red|6.2|Black|1.5
+132|#AB7F20|Yellow|88.2|Rubine Red|5.9|Black|5.9
+133|#775F1F|Yellow|75.0|Rubine Red|5.0|Black|20.0
+134|#F5D27A|Yellow|5.5|Warm Red|0.8|Trans.White|93.7
+135|#F1C15C|Yellow|21.9|Warm Red|3.1|Trans.White|75.0
+136|#EFB646|Yellow|43.8|Warm Red|6.2|Trans.White|50.0
+138|#E68C28|Yellow|86.2|Warm Red|12.3|Black|1.5
+139|#B27827|Yellow|82.3|Warm Red|11.8|Black|5.9
+140|#7D5A25|Yellow|70.0|Warm Red|10.0|Black|20.0
+141|#F5CD66|Yellow|10.9|Rubine Red|1.6|Trans.White|87.5
+142|#F2BF4C|Yellow|21.9|Rubine Red|3.1|Trans.White|75.0
+143|#F0B336|Yellow|43.8|Rubine Red|6.2|Trans.White|50.0
+145|#D08921|Yellow|86.2|Rubine Red|12.3|Black|1.5
+146|#A97620|Yellow|82.3|Rubine Red|11.8|Black|5.9
+147|#786428|Yellow|63.6|Rubine Red|9.1|Black|27.3
+148|#F4D199|Yellow|4.7|Warm Red|1.6|Trans.White|93.7
+149|#F2C688|Yellow|9.4|Warm Red|3.1|Trans.White|87.5
+150|#EDAA50|Yellow|37.5|Warm Red|12.5|Trans.White|50.0
+152|#E68523|Yellow|73.9|Warm Red|24.6|Black|1.5
+153|#C17723|Yellow|70.6|Warm Red|23.5|Black|5.9
+154|#9D6120|Yellow|66.7|Warm Red|22.2|Black|11.1
+155|#F5D7A5|Yellow|2.3|Rubine Red|0.8|Trans.White|96.9
+156|#F1C382|Yellow|9.4|Rubine Red|3.1|Trans.White|87.5
+157|#EBA344|Yellow|37.5|Rubine Red|12.5|Trans.White|50.0
+159|#D0651E|Yellow|73.9|Rubine Red|24.6|Black|1.5
+160|#AB5A20|Yellow|70.6|Rubine Red|23.5|Black|5.9
+161|#66401D|Yellow|60.0|Rubine Red|20.0|Black|20.0
+162|#F0C4A0|Yellow|3.1|Warm Red|3.1|Trans.White|93.8
+163|#EBA677|Yellow|12.5|Warm Red|12.5|Trans.White|75.0
+164|#E68A48|Yellow|25.0|Warm Red|25.0|Trans.White|50.0
+166|#E06C2A|Yellow|49.2|Warm Red|49.2|Black|1.6
+167|#BB5D29|Yellow|47.1|Warm Red|47.1|Black|5.8
+168|#6F3B20|Yellow|40.0|Warm Red|40.0|Black|20.0
+169|#EEBCA8|Yellow|1.6|Warm Red|4.7|Trans.White|93.7
+170|#E89C77|Yellow|6.3|Warm Red|18.7|Trans.White|75.0
+171|#E4834E|Yellow|12.5|Warm Red|37.5|Trans.White|50.0
+173|#D7572B|Yellow|24.3|Warm Red|72.7|Black|3.0
+174|#9C4124|Yellow|22.2|Warm Red|66.7|Black|11.1
+175|#77402E|Yellow|18.2|Warm Red|54.5|Black|27.3
+182|#ECBEC5|Warm Red|4.7|Rubine Red|1.6|Trans.White|93.7
+183|#E79CA6|Warm Red|18.8|Rubine Red|6.2|Trans.White|75.0
+184|#DF6B7C|Warm Red|37.5|Rubine Red|12.5|Trans.White|50.0
+186|#C92A39|Warm Red|73.9|Rubine Red|24.6|Black|1.5
+187|#AC2B37|Warm Red|70.6|Rubine Red|23.5|Black|5.9
+188|#7D2935|Warm Red|60.0|Rubine Red|20.0|Black|20.0
+189|#EBB3BC|Warm Red|7.8|Rubine Red|4.7|Trans.White|87.5
+190|#E58F9E|Warm Red|15.6|Rubine Red|9.4|Trans.White|75.0
+191|#DE6276|Warm Red|31.3|Rubine Red|18.7|Trans.White|50.0
+193|#C32E4C|Warm Red|60.6|Rubine Red|36.4|Black|3.0
+194|#9D2945|Warm Red|55.6|Rubine Red|33.3|Black|11.1
+195|#7E3545|Warm Red|45.4|Rubine Red|27.3|Black|27.3
+196|#EFCAD0|Yellow|0.8|Rubine Red|2.3|Trans.White|96.9
+197|#E8A1B0|Yellow|3.1|Rubine Red|9.4|Trans.White|87.5
+198|#DC5672|Yellow|12.5|Rubine Red|37.5|Trans.White|50.0
+200|#BF2B45|Yellow|24.6|Rubine Red|73.9|Black|1.5
+201|#A12A3D|Yellow|23.5|Rubine Red|70.6|Black|5.9
+202|#8D2838|Yellow|22.2|Rubine Red|66.7|Black|11.1
+203|#EAB3C9|Yellow|0.8|Rubine Red|5.5|Trans.White|93.7
+204|#E387AA|Yellow|3.1|Rubine Red|21.9|Trans.White|75.0
+205|#DD5484|Yellow|6.2|Rubine Red|43.8|Trans.White|50.0
+207|#B0244A|Yellow|12.1|Rubine Red|84.9|Black|3.0
+208|#8C2345|Yellow|11.1|Rubine Red|77.8|Black|11.1
+209|#77253C|Yellow|10.0|Rubine Red|70.0|Black|20.0
+210|#E9ABC2|Rhodamine Red|9.4|Warm Red|3.1|Trans.White|87.5
+211|#E58BAD|Rhodamine Red|18.7|Warm Red|6.3|Trans.White|75.0
+212|#DF6797|Rhodamine Red|37.5|Warm Red|12.5|Trans.White|50.0
+214|#CF2366|Warm Red|24.6|Rhodamine Red|73.9|Black|1.5
+215|#AA2157|Warm Red|23.5|Rhodamine Red|70.6|Black|5.9
+216|#802447|Warm Red|20.0|Rhodamine Red|60.0|Black|20.0
+223|#E39EC1|Rubine Red|4.7|Rhodamine Red|7.8|Trans.White|87.5
+224|#D977A9|Rubine Red|9.4|Rhodamine Red|15.6|Trans.White|75.0
+225|#D3468F|Rubine Red|18.8|Rhodamine Red|31.2|Trans.White|50.0
+227|#AF1C63|Rubine Red|36.4|Rhodamine Red|60.6|Black|3.0
+228|#8F2054|Rubine Red|33.3|Rhodamine Red|55.6|Black|11.1
+229|#6D2244|Rubine Red|27.3|Rhodamine Red|45.4|Black|27.3
+236|#E4B6D2|Rhodamine Red|10.2|Purple|2.3|Trans.White|87.5
+237|#DA93BD|Rhodamine Red|20.3|Purple|4.7|Trans.White|75.0
+238|#CC6CA6|Rhodamine Red|40.6|Purple|9.4|Trans.White|50.0
+240|#BF4994|Rhodamine Red|78.8|Purple|18.2|Black|3.0
+241|#AC2B81|Rhodamine Red|76.5|Purple|17.6|Black|5.9
+242|#81255C|Rhodamine Red|65.0|Purple|15.0|Black|20.0
+243|#E3BBD4|Rhodamine Red|2.7|Purple|3.5|Trans.White|93.8
+244|#D7A2C6|Rhodamine Red|5.5|Purple|7.0|Trans.White|87.5
+245|#C987B5|Rhodamine Red|10.9|Purple|14.1|Trans.White|75.0
+247|#AB3388|Rhodamine Red|43.1|Purple|55.4|Black|1.5
+248|#A12D86|Rhodamine Red|41.2|Purple|52.9|Black|5.9
+249|#85326B|Rhodamine Red|35.0|Purple|45.0|Black|20.0
+256|#DCC8DD|Rubine Red|4.7|Process Blue|1.6|Trans.White|93.7
+257|#C9ACCD|Rubine Red|9.4|Process Blue|3.1|Trans.White|87.5
+258|#92579B|Rubine Red|37.5|Process Blue|12.5|Trans.White|50.0
+260|#6B2F6B|Rubine Red|70.6|Process Blue|23.5|Black|5.9
+261|#62295C|Rubine Red|66.7|Process Blue|22.2|Black|11.1
+262|#5C2D54|Rubine Red|60.0|Process Blue|20.0|Black|20.0
+263|#DBCEE3|Purple|2.3|Reflex Blue|0.8|Trans.White|96.9
+264|#BBA5CC|Purple|9.4|Reflex Blue|3.1|Trans.White|87.5
+265|#8D6CAB|Purple|37.5|Reflex Blue|12.5|Trans.White|50.0
+267|#61398B|Purple|72.7|Reflex Blue|24.3|Black|3.0
+268|#59317C|Purple|66.7|Reflex Blue|22.2|Black|11.1
+269|#522D6A|Purple|60.0|Reflex Blue|20.0|Black|20.0
+270|#B5B7D7|Rubine Red|3.1|Reflex Blue|3.1|Trans.White|93.8
+271|#9093C4|Rubine Red|6.3|Reflex Blue|6.3|Trans.White|87.4
+272|#7A79B3|Rubine Red|12.5|Reflex Blue|12.5|Trans.White|75.0
+274|#302D63|Rubine Red|48.5|Reflex Blue|48.5|Black|3.0
+275|#2C2855|Rubine Red|47.1|Reflex Blue|47.1|Black|5.8
+276|#28223C|Rubine Red|40.0|Reflex Blue|40.0|Black|20.0
+283|#98C3E5|Reflex Blue|4.7|Process Blue|1.6|Trans.White|93.7
+284|#75ACDA|Reflex Blue|9.4|Process Blue|3.1|Trans.White|87.5
+285|#2B74B7|Reflex Blue|37.5|Process Blue|12.5|Trans.White|50.0
+287|#1A4784|Reflex Blue|72.7|Process Blue|24.3|Black|3.0
+288|#223D72|Reflex Blue|70.6|Process Blue|23.5|Black|5.9
+289|#21304E|Reflex Blue|60.0|Process Blue|20.0|Black|20.0
+290|#C0E1ED|Reflex Blue|1.6|Process Blue|1.6|Trans.White|96.8
+291|#A1CDEB|Reflex Blue|6.3|Process Blue|6.3|Trans.White|87.4
+292|#6EB1DE|Reflex Blue|12.5|Process Blue|12.5|Trans.White|75.0
+294|#1B4677|Reflex Blue|47.1|Process Blue|47.1|Black|5.8
+295|#1F3A60|Reflex Blue|44.4|Process Blue|44.4|Black|11.2
+296|#242935|Reflex Blue|36.4|Process Blue|36.4|Black|27.2
+297|#7CCBEA|Reflex Blue|2.3|Process Blue|10.2|Trans.White|87.5
+298|#51BAE8|Reflex Blue|4.7|Process Blue|20.3|Trans.White|75.0
+299|#00A0DC|Reflex Blue|9.4|Process Blue|40.6|Trans.White|50.0
+301|#005B95|Reflex Blue|18.2|Process Blue|78.8|Black|3.0
+302|#00496A|Reflex Blue|16.7|Process Blue|72.2|Black|11.1
+303|#0E3747|Reflex Blue|15.0|Process Blue|65.0|Black|20.0
+310|#89CCDA|Process Blue|10.2|Green|2.3|Trans.White|87.5
+311|#4FBBD1|Process Blue|20.3|Green|4.7|Trans.White|75.0
+312|#00A8D0|Process Blue|40.6|Green|9.4|Trans.White|50.0
+314|#0084AC|Process Blue|80.0|Green|18.5|Black|1.5
+315|#006A85|Process Blue|76.5|Green|17.6|Black|5.9
+316|#004D58|Process Blue|65.0|Green|15.0|Black|20.0
+317|#C4E1DE|Process Blue|1.6|Green|1.6|Trans.White|96.8
+318|#A1D3D3|Process Blue|6.3|Green|6.3|Trans.White|87.4
+319|#6FC1C2|Process Blue|12.5|Green|12.5|Trans.White|75.0
+321|#009296|Process Blue|49.2|Green|49.2|Black|1.6
+322|#007A7B|Process Blue|47.1|Green|47.1|Black|5.8
+323|#006160|Process Blue|44.4|Green|44.4|Black|11.2
+324|#B1D8D5|Yellow|0.8|Process Blue|5.5|Trans.White|93.7
+325|#88C9C4|Yellow|3.1|Process Blue|21.9|Trans.White|75.0
+326|#2FB2AB|Yellow|6.2|Process Blue|43.8|Trans.White|50.0
+328|#007568|Yellow|12.1|Process Blue|84.9|Black|3.0
+329|#006A5F|Yellow|11.8|Process Blue|82.3|Black|5.9
+330|#265C50|Yellow|10.0|Process Blue|70.0|Black|20.0
+337|#A8D3C6|Yellow|1.6|Process Blue|4.7|Trans.White|93.7
+338|#8FC9B8|Yellow|6.2|Process Blue|18.8|Trans.White|75.0
+339|#1DAC8A|Yellow|12.5|Process Blue|37.5|Trans.White|50.0
+341|#00845B|Yellow|23.5|Process Blue|70.6|Black|5.9
+342|#007055|Yellow|22.2|Process Blue|66.7|Black|11.1
+343|#285E48|Yellow|20.0|Process Blue|60.0|Black|20.0
+344|#B4D8BA|Yellow|2.3|Process Blue|3.9|Trans.White|93.8
+345|#A0CFA8|Yellow|4.7|Process Blue|7.8|Trans.White|87.5
+346|#87C597|Yellow|9.4|Process Blue|15.6|Trans.White|75.0
+348|#008F4C|Yellow|36.4|Process Blue|60.6|Black|3.0
+349|#1E7040|Yellow|33.3|Process Blue|55.6|Black|11.1
+350|#32553B|Yellow|27.3|Process Blue|45.4|Black|27.3
+351|#BEDBBF|Yellow|1.2|Green|5.1|Trans.White|93.7
+352|#ACD3B1|Yellow|2.3|Green|10.2|Trans.White|87.5
+353|#A3CFAB|Yellow|4.7|Green|20.3|Trans.White|75.0
+355|#00A144|Yellow|18.5|Green|80.0|Black|1.5
+356|#008139|Yellow|17.6|Green|76.5|Black|5.9
+357|#1C5630|Yellow|15.0|Green|65.0|Black|20.0
+358|#B4D4A2|Yellow|7.8|Process Blue|4.7|Trans.White|87.5
+359|#AAD095|Yellow|15.6|Process Blue|9.4|Trans.White|75.0
+360|#7CBB5A|Yellow|31.2|Process Blue|18.8|Trans.White|50.0
+362|#4EA93F|Yellow|60.6|Process Blue|36.4|Black|3.0
+363|#4F9237|Yellow|58.8|Process Blue|35.3|Black|5.9
+364|#4C782D|Yellow|55.6|Process Blue|33.3|Black|11.1
+365|#CADC9D|Yellow|4.7|Process Blue|1.6|Trans.White|93.7
+366|#BDD68D|Yellow|9.4|Process Blue|3.1|Trans.White|87.5
+367|#ABCC6D|Yellow|18.7|Process Blue|6.3|Trans.White|75.0
+369|#72B431|Yellow|73.9|Process Blue|24.6|Black|1.5
+370|#6A9529|Yellow|70.6|Process Blue|23.5|Black|5.9
+371|#586520|Yellow|60.0|Process Blue|20.0|Black|20.0
+372|#D9E29D|Yellow|4.7|Green|1.6|Trans.White|93.7
+373|#D1DD8D|Yellow|9.4|Green|3.1|Trans.White|87.5
+374|#C3D468|Yellow|18.8|Green|6.2|Trans.White|75.0
+376|#98C11D|Yellow|73.9|Green|24.6|Black|1.5
+377|#88A620|Yellow|70.6|Green|23.5|Black|5.9
+378|#5D6821|Yellow|60.0|Green|20.0|Black|20.0
+379|#E0E17A|Yellow|11.7|Process Blue|0.8|Trans.White|87.5
+380|#D7DB54|Yellow|23.4|Process Blue|1.6|Trans.White|75.0
+381|#CBD421|Yellow|46.9|Process Blue|3.1|Trans.White|50.0
+383|#A7B019|Yellow|90.9|Process Blue|6.1|Black|3.0
+384|#979916|Yellow|88.2|Process Blue|5.9|Black|5.9
+385|#7E7721|Yellow|75.0|Process Blue|5.0|Black|20.0
+386|#E7E36D|Yellow|11.7|Green|0.8|Trans.White|87.5
+387|#E1DE50|Yellow|23.4|Green|1.6|Trans.White|75.0
+388|#DBDC4F|Yellow|46.9|Green|3.1|Trans.White|50.0
+390|#BCC600|Yellow|92.3|Green|6.2|Black|1.5
+391|#9B9912|Yellow|88.2|Green|5.9|Black|5.9
+392|#868118|Yellow|83.3|Green|5.6|Black|11.1
+393|#ECE683|Yellow|6.2|Green|0.2|Trans.White|93.6
+394|#EDE461|Yellow|24.8|Green|0.8|Trans.White|74.4
+395|#E8DF2F|Yellow|49.2|Green|1.6|Trans.White|49.2
+397|#C0B900|Yellow|95.5|Green|3.0|Black|1.5
+398|#B3A700|Yellow|94.2|Green|2.9|Black|2.9
+399|#A09407|Yellow|91.4|Green|2.9|Black|5.7
+406|#CBC4BD|Rubine Red|0.2|Black|1.3|Trans.White|98.5
+407|#B3AAA4|Rubine Red|0.4|Black|2.6|Trans.White|97.0
+408|#9F938C|Rubine Red|0.8|Black|5.5|Trans.White|93.7
+409|#8B807A|Rubine Red|1.6|Black|10.9|Trans.White|87.5
+410|#7A6D68|Rubine Red|3.1|Black|21.9|Trans.White|75.0
+411|#5E534E|Rubine Red|6.3|Black|43.7|Trans.White|50.0
+413|#C7C6BB|Green|0.4|Black|1.1|Trans.White|98.5
+414|#AFAFA3|Green|0.7|Black|2.3|Trans.White|97.0
+415|#929388|Green|1.6|Black|4.7|Trans.White|93.7
+416|#7B7D72|Green|3.1|Black|9.4|Trans.White|87.5
+417|#63655A|Green|6.2|Black|18.8|Trans.White|75.0
+418|#55574C|Green|12.5|Black|37.5|Trans.White|50.0
+420|#D5D4D0|Reflex Blue|0.4|Black|1.1|Trans.White|98.5
+421|#B8B9B7|Reflex Blue|0.7|Black|2.3|Trans.White|97.0
+422|#A5A7A8|Reflex Blue|1.6|Black|4.7|Trans.White|93.7
+423|#939694|Reflex Blue|3.1|Black|9.4|Trans.White|87.5
+424|#787B7E|Reflex Blue|6.2|Black|18.8|Trans.White|75.0
+425|#4F575C|Reflex Blue|12.5|Black|37.5|Trans.White|50.0
+427|#D8DAD9|Reflex Blue|0.6|Black|1.0|Trans.White|98.4
+428|#C9CED1|Reflex Blue|1.1|Black|1.9|Trans.White|97.0
+429|#A9B0B7|Reflex Blue|2.3|Black|3.9|Trans.White|93.8
+430|#858F98|Reflex Blue|4.7|Black|7.8|Trans.White|87.5
+431|#5D6A76|Reflex Blue|9.4|Black|15.6|Trans.White|75.0
+432|#3C4652|Reflex Blue|18.8|Black|31.2|Trans.White|50.0
+434|#D2C9C8|Warm Red|2.3|Green|4.0|Trans.White|93.7
+435|#C1B7BB|Warm Red|4.7|Green|7.8|Trans.White|87.5
+436|#B0A2AA|Warm Red|9.4|Green|15.6|Trans.White|75.0
+437|#7E6E76|Warm Red|18.8|Green|31.2|Trans.White|50.0
+439|#474041|Warm Red|35.3|Green|58.8|Black|5.9
+440|#3D3836|Warm Red|30.0|Green|50.0|Black|20.0
+441|#BFCDC8|Warm Red|1.4|Green|4.1|Trans.White|94.5
+442|#ACB7B2|Warm Red|2.8|Green|8.3|Trans.White|88.9
+443|#98A3A5|Warm Red|5.6|Green|16.9|Trans.White|77.5
+444|#768687|Warm Red|12.5|Green|37.5|Trans.White|50.0
+446|#4C5351|Warm Red|23.3|Green|70.1|Black|6.6
+447|#444642|Warm Red|19.4|Green|58.2|Black|22.4
+450|#5C4E28|Yellow|49.2|Rubine Red|26.2|Process Blue|24.6
+457|#B4981D|Yellow|87.5|Warm Red|6.3|Reflex Blue|6.2
+464|#916224|Yellow|60.1|Rubine Red|26.6|Process Blue|13.3
+471|#BA6A2F|Yellow|56.2|Warm Red|37.5|Reflex Blue|6.3
+478|#774733|Yellow|50.0|Rubine Red|37.5|Reflex Blue|12.5
+483|#653B2E|Yellow|40.0|Rubine Red|40.0|Black|20.0
+484|#A33E2E|Yellow|47.0|Rubine Red|47.1|Black|5.9
+486|#E8957C|Yellow|12.5|Rubine Red|12.5|Trans.White|75.0
+487|#ECAA90|Yellow|6.2|Rubine Red|6.3|Trans.White|87.5
+488|#F0C0AC|Yellow|3.1|Rubine Red|3.1|Trans.White|93.8
+489|#F3D0BA|Yellow|1.5|Rubine Red|1.6|Trans.White|96.9
+490|#603228|Warm Red|65.0|Process Blue|15.0|Black|20.0
+491|#7E3D3C|Warm Red|76.5|Process Blue|17.6|Black|5.9
+493|#DA8EA0|Warm Red|20.3|Process Blue|4.7|Trans.White|75.0
+494|#E9A5B7|Warm Red|10.2|Process Blue|2.3|Trans.White|87.5
+495|#EDBFCB|Warm Red|5.1|Process Blue|1.2|Trans.White|93.7
+496|#EFC6D0|Warm Red|2.5|Process Blue|0.6|Trans.White|96.9
+497|#54342C|Warm Red|50.0|Green|30.0|Black|20.0
+498|#6A3932|Warm Red|58.8|Green|35.3|Black|5.9
+500|#C58B93|Warm Red|15.6|Green|9.4|Trans.White|75.0
+501|#DCA8B2|Warm Red|7.8|Green|4.7|Trans.White|87.5
+502|#EBC3C6|Warm Red|3.9|Green|2.3|Trans.White|93.8
+503|#EDCDD1|Warm Red|1.9|Green|1.2|Trans.White|96.9
+504|#5D353B|Warm Red|65.0|Reflex Blue|15.0|Black|20.0
+505|#6F3B42|Warm Red|76.5|Reflex Blue|17.6|Black|5.9
+507|#D497B0|Warm Red|20.3|Reflex Blue|4.7|Trans.White|75.0
+508|#E3AFC4|Warm Red|10.2|Reflex Blue|2.3|Trans.White|87.5
+509|#EABBCE|Warm Red|5.1|Reflex Blue|1.2|Trans.White|93.7
+510|#EFC6D3|Warm Red|2.5|Reflex Blue|0.6|Trans.White|96.9
+511|#622A52|Rhodamine Red|60.0|Green|20.0|Black|20.0
+512|#85367B|Rhodamine Red|70.6|Green|23.5|Black|5.9
+514|#CD95C0|Rhodamine Red|18.8|Green|6.2|Trans.White|75.0
+515|#DCADCD|Rhodamine Red|9.4|Green|3.1|Trans.White|87.5
+516|#E5C0D7|Rhodamine Red|4.7|Green|1.6|Trans.White|93.7
+517|#EAC9DC|Rhodamine Red|2.3|Green|0.8|Trans.White|96.9
+518|#4F2F44|Rubine Red|50.0|Green|30.0|Black|20.0
+519|#5E2D5D|Rubine Red|58.8|Green|35.3|Black|5.9
+521|#AB84B6|Rubine Red|15.6|Green|9.4|Trans.White|75.0
+522|#BEA0C7|Rubine Red|7.8|Green|4.7|Trans.White|87.5
+523|#CEB6D4|Rubine Red|3.9|Green|2.3|Trans.White|93.8
+524|#DBC7DD|Rubine Red|1.9|Green|1.2|Trans.White|96.9
+525|#572A5D|Purple|62.5|Green|17.5|Black|20.0
+526|#743A8D|Purple|73.5|Green|20.6|Black|5.9
+528|#AE8CBD|Purple|19.5|Green|5.5|Trans.White|75.0
+529|#C0A2CA|Purple|9.8|Green|2.7|Trans.White|87.5
+530|#D1B8D5|Purple|4.9|Green|1.4|Trans.White|93.7
+531|#DDC7DD|Purple|2.4|Green|0.7|Trans.White|96.9
+532|#282932|Rubine Red|30.0|Green|50.0|Black|20.0
+533|#263147|Rubine Red|35.3|Green|58.8|Black|5.9
+535|#90A2BF|Rubine Red|9.4|Green|15.6|Trans.White|75.0
+536|#A3B3CB|Rubine Red|4.7|Green|7.8|Trans.White|87.5
+537|#C1CFDD|Rubine Red|2.3|Green|3.9|Trans.White|93.8
+538|#CFD9E3|Rubine Red|1.2|Green|1.9|Trans.White|96.9
+539|#1D2E43|Yellow|10.0|Reflex Blue|70.0|Black|20.0
+540|#163D5C|Yellow|11.8|Reflex Blue|82.3|Black|5.9
+542|#70A7D0|Yellow|3.1|Reflex Blue|21.9|Trans.White|75.0
+543|#A7C6E4|Yellow|1.6|Reflex Blue|10.9|Trans.White|87.5
+544|#BDD6E7|Yellow|0.8|Reflex Blue|5.5|Trans.White|93.7
+545|#C9DFEE|Yellow|0.4|Reflex Blue|2.7|Trans.White|96.9
+546|#112E3A|Yellow|20.0|Reflex Blue|60.0|Black|20.0
+547|#053745|Yellow|23.5|Reflex Blue|70.6|Black|5.9
+549|#619EB7|Yellow|6.2|Reflex Blue|18.8|Black|75.0
+550|#8CB6CA|Yellow|3.1|Reflex Blue|9.4|Black|87.5
+551|#9CC3D1|Yellow|1.6|Reflex Blue|4.7|Black|93.7
+552|#BFD5DD|Yellow|0.8|Reflex Blue|2.3|Black|96.9
+553|#325040|Yellow|40.0|Reflex Blue|40.0|Black|20.0
+554|#336447|Yellow|47.1|Reflex Blue|47.1|Black|5.8
+556|#79A78D|Yellow|12.5|Reflex Blue|12.5|Trans.White|75.0
+557|#8CB4A1|Yellow|6.2|Reflex Blue|6.3|Trans.White|87.5
+558|#A3C4B6|Yellow|3.1|Reflex Blue|3.2|Trans.White|93.7
+559|#B2CEC0|Yellow|1.6|Reflex Blue|1.6|Trans.White|96.8
+560|#2A4538|Warm Red|7.5|Green|72.5|Black|20.0
+561|#236151|Warm Red|8.8|Green|85.3|Black|5.9
+563|#79BBAB|Warm Red|2.3|Green|22.7|Trans.White|75.0
+564|#96C9BC|Warm Red|1.2|Green|11.3|Trans.White|87.5
+565|#B4D6CB|Warm Red|0.6|Green|5.7|Trans.White|93.7
+566|#D2E3D7|Warm Red|0.3|Green|2.8|Trans.White|96.9
+567|#214C3D|Warm Red|5.0|Green|75.0|Black|20.0
+568|#06715C|Warm Red|5.9|Green|88.2|Black|5.9
+570|#82C6B0|Warm Red|1.6|Green|23.4|Trans.White|75.0
+571|#A6D3C1|Warm Red|0.8|Green|11.7|Trans.White|87.5
+572|#BEDDCE|Warm Red|0.4|Green|5.9|Trans.White|93.7
+573|#CAE2D6|Warm Red|0.2|Green|2.9|Trans.White|96.9
+574|#4C5828|Yellow|60.0|Reflex Blue|20.0|Black|20.0
+575|#658237|Yellow|70.6|Reflex Blue|23.5|Black|5.9
+577|#B3CC84|Yellow|18.7|Reflex Blue|6.3|Trans.White|75.0
+578|#C2D89A|Yellow|9.4|Reflex Blue|3.1|Trans.White|87.5
+579|#C7DAA0|Yellow|4.7|Reflex Blue|1.6|Trans.White|93.7
+580|#CDDEAD|Yellow|2.3|Reflex Blue|0.8|Trans.White|96.9
+581|#655F1C|Yellow|75.0|Reflex Blue|5.0|Black|20.0
+582|#93921B|Yellow|88.2|Reflex Blue|5.9|Black|5.9
+584|#D0D741|Yellow|23.4|Reflex Blue|1.6|Trans.White|75.0
+585|#DDDF73|Yellow|11.7|Reflex Blue|0.8|Trans.White|87.5
+586|#E3E385|Yellow|5.9|Reflex Blue|0.4|Trans.White|93.7
+587|#E4E597|Yellow|2.9|Reflex Blue|0.2|Trans.White|96.9
+600|#F3EDAA|Yellow|1.54|Black|0.02|Trans.White|98.44
+601|#EFEA9B|Yellow|3.08|Black|0.05|Trans.White|96.87
+602|#EDE88A|Yellow|6.2|Black|0.1|Trans.White|93.7
+603|#EDE457|Yellow|12.3|Black|0.2|Trans.White|87.5
+604|#EFE32A|Yellow|24.6|Black|0.4|Trans.White|75.0
+605|#E6CF00|Yellow|49.2|Black|0.8|Trans.White|50.0
+606|#D9BE00|Yellow|73.8|Black|1.2|Trans.White|25.0
+607|#F1ECAB|Yellow|1.47|Black|0.09|Trans.White|98.44
+608|#EEE895|Yellow|2.9|Black|0.2|Trans.White|96.9
+609|#E9E37B|Yellow|5.9|Black|0.4|Trans.White|93.7
+610|#E4D955|Yellow|11.8|Black|0.7|Trans.White|87.5
+611|#D8CC2D|Yellow|23.5|Black|1.5|Trans.White|75.0
+612|#CAB900|Yellow|47.1|Black|2.9|Trans.White|50.0
+613|#BCA705|Yellow|70.6|Black|4.4|Trans.White|25.0
+614|#E7E2B1|Yellow|1.3|Black|0.3|Trams.White|98.4
+615|#DFD99F|Yellow|2.5|Black|0.6|Trams.White|96.9
+616|#D7CE8C|Yellow|5.0|Black|1.3|Trams.White|93.7
+617|#CDC26C|Yellow|10.0|Black|2.5|Trams.White|87.5
+618|#B5A742|Yellow|20.0|Black|5.0|Trams.White|75.0
+619|#A2942C|Yellow|40.0|Black|10.0|Trams.White|50.0
+620|#948521|Yellow|60.0|Black|15.0|Trams.White|25.0
+621|#D8E2D4|Green|1.1|Black|0.4|Trans.White|98.5
+622|#BBD1C2|Green|2.3|Black|0.9|Trans.White|96.8
+623|#A2BFAF|Green|4.5|Black|1.7|Trans.White|93.8
+624|#87A796|Green|9.1|Black|3.4|Trans.White|87.5
+625|#678B7A|Green|18.2|Black|6.8|Trans.White|75.0
+626|#3A6A58|Green|36.4|Black|13.6|Trans.White|50.0
+628|#C8E3E2|Process Blue|1.47|Black|0.09|Trans.White|98.44
+629|#A5D5DC|Process Blue|2.9|Black|0.2|Trans.White|96.9
+630|#87CBD8|Process Blue|5.9|Black|0.4|Trans.White|93.7
+631|#29B5CF|Process Blue|11.8|Black|0.7|Trans.White|87.5
+632|#009ABB|Process Blue|23.5|Black|1.5|Trans.White|75.0
+633|#007FA3|Process Blue|47.1|Black|2.9|Trans.White|50.0
+634|#006D90|Process Blue|70.6|Black|4.4|Trans.White|25.0
+635|#B6DCE4|Process Blue|3.08|Black|0.05|Trans.White|96.87
+636|#A3D5E3|Process Blue|6.2|Black|0.1|Trans.White|93.7
+637|#65C1DE|Process Blue|12.3|Black|0.2|Trans.White|87.5
+638|#00ADD7|Process Blue|24.6|Black|0.4|Trans.White|75.0
+639|#0098D0|Process Blue|49.2|Black|0.8|Trans.White|50.0
+640|#0085BE|Process Blue|73.8|Black|1.2|Trans.White|25.0
+641|#0077B5|Process Blue|86.5|Black|1.4|Trans.White|12.1
+642|#D6E2EB|Reflex Blue|1.3|Black|0.3|Trans.White|98.4
+643|#C7D9E7|Reflex Blue|2.5|Black|0.6|Trans.White|96.9
+644|#97B8D4|Reflex Blue|5.0|Black|1.3|Trans.White|93.7
+645|#79A0C6|Reflex Blue|10.0|Black|2.5|Trans.White|87.5
+646|#5588B5|Reflex Blue|20.0|Black|5.0|Trans.White|75.0
+647|#0D5B90|Reflex Blue|40.0|Black|10.0|Trans.White|50.0
+648|#1D3D66|Reflex Blue|60.0|Black|15.0|Trans.White|25.0
+649|#DEE5ED|Blue 072|1.3|Black|0.3|Trans.White|98.4
+650|#CAD5E4|Blue 072|2.5|Black|0.6|Trans.White|96.9
+651|#A3BAD8|Blue 072|5.0|Black|1.3|Trans.White|93.7
+652|#759AC4|Blue 072|10.0|Black|2.5|Trans.White|87.5
+653|#235E96|Blue 072|20.0|Black|5.0|Trans.White|75.0
+654|#20426C|Blue 072|40.0|Black|10.0|Trans.White|50.0
+655|#25355A|Blue 072|60.0|Black|15.0|Trans.White|25.0
+656|#DFE8F2|Blue 072|1.47|Black|0.09|Trans.White|98.44
+657|#C6D6EB|Blue 072|2.9|Black|0.2|Trans.White|96.9
+658|#A9C4E3|Blue 072|5.9|Black|0.4|Trans.White|93.7
+659|#7BA0D0|Blue 072|11.8|Black|0.7|Trans.White|87.5
+660|#3975B7|Blue 072|23.5|Black|1.5|Trans.White|75.0
+661|#275197|Blue 072|47.1|Black|2.9|Trans.White|50.0
+662|#303F82|Blue 072|70.6|Black|4.4|Trans.White|25.0
+663|#E4DEE7|Violet|1.1|Black|0.4|Trans.White|98.5
+664|#DED7E3|Violet|2.3|Black|0.9|Trans.White|96.8
+665|#C8BFD8|Violet|4.5|Black|1.7|Trans.White|93.8
+666|#9F94B8|Violet|9.1|Black|3.4|Trans.White|87.5
+667|#746796|Violet|18.2|Black|6.8|Trans.White|75.0
+668|#5C487A|Violet|36.4|Black|13.6|Trans.White|50.0
+669|#3D2B5A|Violet|54.5|Black|20.5|Trans.White|25.0
+670|#EDD5E4|Rubine Red|1.47|Black|0.09|Trans.White|98.44
+671|#E5C3D9|Rubine Red|2.9|Black|0.2|Trans.White|96.9
+672|#DBA5C7|Rubine Red|5.9|Black|0.4|Trans.White|93.7
+673|#D492BB|Rubine Red|11.8|Black|0.7|Trans.White|87.5
+674|#C35899|Rubine Red|23.5|Black|1.5|Trans.White|75.0
+675|#B11F79|Rubine Red|47.1|Black|2.9|Trans.White|50.0
+676|#9F1E54|Rubine Red|70.6|Black|4.4|Trans.White|25.0
+677|#E7D2DF|Rubine Red|1.3|Black|0.3|Trans.White|98.4
+678|#E2C7D9|Rubine Red|2.5|Black|0.6|Trans.White|96.9
+679|#E3C1D7|Rubine Red|5.0|Black|1.3|Trans.White|93.7
+680|#CB96B9|Rubine Red|10.0|Black|2.5|Trans.White|87.5
+681|#B973A0|Rubine Red|20.0|Black|5.0|Trans.White|75.0
+682|#994879|Rubine Red|40.0|Black|10.0|Trans.White|50.0
+683|#7F2952|Rubine Red|60.0|Black|15.0|Trans.White|25.0
+684|#E4CAD6|Rhodamine Red|1.1|Black|0.4|Trans.White|98.5
+685|#E4BED2|Rhodamine Red|2.3|Black|0.9|Trans.White|96.8
+686|#D9AAC6|Rhodamine Red|4.5|Black|1.7|Trans.White|93.8
+687|#C489AB|Rhodamine Red|9.1|Black|3.4|Trans.White|87.5
+688|#B56F97|Rhodamine Red|18.2|Black|6.8|Trans.White|75.0
+689|#923C6C|Rhodamine Red|36.4|Black|13.6|Trans.White|50.0
+691|#F0D8D7|Red 032|1.3|Black|0.3|Trans.White|98.4
+692|#E5C1C7|Red 032|2.5|Black|0.6|Trans.White|96.9
+693|#D8A7B4|Red 032|5.0|Black|1.3|Trans.White|93.7
+694|#C98F9C|Red 032|10.0|Black|2.5|Trans.White|87.5
+695|#B77783|Red 032|20.0|Black|5.0|Trans.White|75.0
+696|#964B57|Red 032|40.0|Black|10.0|Trans.White|50.0
+697|#8C434C|Red 032|60.0|Black|15.0|Trans.White|25.0
+698|#F2D7DB|Red 032|1.47|Black|0.09|Trans.White|98.44
+699|#EEC4CE|Red 032|2.9|Black|0.2|Trans.White|96.9
+700|#EBB1BF|Red 032|5.9|Black|0.4|Trans.White|93.7
+701|#E591A6|Red 032|11.8|Black|0.7|Trans.White|87.5
+702|#D3697F|Red 032|23.5|Black|1.5|Trans.White|75.0
+703|#BA4458|Red 032|47.1|Black|2.9|Trans.White|50.0
+704|#A4303C|Red 032|70.6|Black|4.4|Trans.White|25.0
+705|#F3E0E3|Red 032|1.97|Black|0.03|Trans.White|98.0
+706|#F0CCD0|Red 032|3.08|Black|0.05|Trans.White|96.87
+707|#ECB8C4|Red 032|6.2|Black|0.1|Trans.White|93.7
+708|#E798A6|Red 032|12.3|Black|0.2|Trans.White|87.5
+709|#E27A89|Red 032|24.6|Black|0.4|Trans.White|75.0
+710|#DE5A6C|Red 032|49.2|Black|0.8|Trans.White|50.0
+711|#DA3248|Red 032|73.8|Black|1.2|Trans.White|25.0
+712|#F2CEB0|Orange 021|1.94|Black|0.06|Trans.White|98.0
+713|#F1C39F|Orange 021|3.0|Black|0.1|Trans.White|96.9
+714|#EEAF7A|Orange 021|6.1|Black|0.2|Trans.White|93.7
+715|#E9954B|Orange 021|12.1|Black|0.4|Trans.White|87.5
+716|#E68835|Orange 021|24.2|Black|0.8|Trans.White|75.0
+717|#E37A33|Orange 021|48.5|Black|1.5|Trans.White|50.0
+718|#D1692E|Orange 021|72.7|Black|2.3|Trans.White|25.0
+719|#EED0AD|Orange 021|1.7|Black|0.3|Trans.White|98.0
+720|#E9BA90|Orange 021|2.6|Black|0.5|Trans.White|96.9
+721|#E2A770|Orange 021|5.3|Black|1.0|Trans.White|93.7
+722|#CB8644|Orange 021|10.5|Black|2.0|Trans.White|87.5
+723|#B9701D|Orange 021|21.1|Black|3.9|Trans.White|75.0
+724|#98561F|Orange 021|42.1|Black|7.9|Trans.White|50.0
+725|#81461D|Orange 021|63.2|Black|11.8|Trans.White|25.0
+726|#E6C9A5|Orange 021|1.1|Black|0.4|Trans.White|98.5
+727|#DCB894|Orange 021|2.3|Black|0.9|Trans.White|96.8
+728|#CA9F75|Orange 021|4.5|Black|1.7|Trans.White|93.8
+729|#BB854D|Orange 021|9.1|Black|3.4|Trans.White|87.5
+730|#A06932|Orange 021|18.2|Black|6.8|Trans.White|75.0
+731|#79491D|Orange 021|36.4|Black|13.6|Trans.White|50.0
+732|#6B431C|Orange 021|54.5|Black|20.5|Trans.White|25.0
+1205|#F9E49D|Yellow|5.7|Warm Red|0.6|Trans.White|93.7
+1215|#F7DC86|Yellow|7.6|Warm Red|0.8|Trans.White|91.6
+1225|#F2C150|Yellow|45.3|Warm Red|4.7|Trans.White|50.0
+1245|#C08F23|Yellow|85.3|Warm Red|8.8|Black|5.9
+1255|#AC8325|Yellow|80.6|Warm Red|8.3|Black|11.1
+1265|#907127|Yellow|72.5|Warm Red|7.5|Black|20.0
+1345|#F2CB8E|Yellow|7.4|Warm Red|1.7|Trans.White|90.9
+1355|#F1C27A|Yellow|14.8|Warm Red|3.4|Trans.White|81.8
+1365|#EDAE5A|Yellow|32.5|Warm Red|7.5|Trans.White|60.0
+1385|#D9852D|Yellow|78.8|Warm Red|18.2|Black|3.0
+1395|#A06928|Yellow|72.2|Warm Red|16.7|Black|11.1
+1405|#745125|Yellow|61.9|Warm Red|14.3|Black|23.8
+1555|#F0C199|Yellow|7.0|Warm Red|5.5|Trans.White|87.5
+1565|#ECAB77|Yellow|14.1|Warm Red|10.9|Trans.White|75.0
+1575|#E89449|Yellow|28.1|Warm Red|21.9|Trans.White|50.0
+1595|#DA7028|Yellow|54.5|Warm Red|42.5|Black|3.0
+1605|#A35A24|Yellow|50.0|Warm Red|38.9|Black|11.1
+1615|#8C4E20|Yellow|47.4|Warm Red|36.8|Black|15.8
+1625|#EBAB8B|Yellow|4.7|Warm Red|7.8|Trans.White|87.5
+1635|#E8986D|Yellow|9.4|Warm Red|15.6|Trans.White|75.0
+1645|#E4824A|Yellow|18.7|Warm Red|31.3|Trans.White|50.0
+1665|#DF6426|Yellow|36.9|Warm Red|61.6|Black|1.5
+1675|#A94B26|Yellow|34.3|Warm Red|57.1|Black|8.6
+1685|#874122|Yellow|31.6|Warm Red|52.6|Black|15.8
+1765|#EAACAE|Warm Red|10.9|Rubine Red|1.6|Trans.White|87.5
+1775|#EDBDC2|Warm Red|10.9|Rubine Red|1.6|Trans.White|87.5
+1785|#E89FA2|Warm Red|21.9|Rubine Red|3.1|Trans.White|75.0
+1795|#E06966|Warm Red|86.2|Rubine Red|12.3|Black|1.5
+1805|#DD5B61|Warm Red|82.3|Rubine Red|11.8|Black|5.9
+1815|#DE5346|Warm Red|73.7|Rubine Red|10.5|Black|15.8
+1895|#EDC0D2|Warm Red|3.1|Rubine Red|3.1|Trans.White|93.8
+1905|#E8A4B8|Warm Red|6.3|Rubine Red|6.3|Trans.White|87.4
+1915|#E16F8F|Warm Red|12.5|Rubine Red|12.5|Trans.White|75.0
+1935|#CC3057|Warm Red|49.2|Rubine Red|49.2|Black|1.6
+1945|#AC2C4A|Warm Red|47.1|Rubine Red|47.1|Black|5.8
+1955|#922841|Warm Red|44.4|Rubine Red|44.4|Black|11.2
+2365|#E8C1D7|Rhodamine Red|1.9|Purple|1.2|Trans.White|96.9
+2375|#CA85B4|Rhodamine Red|15.6|Purple|9.4|Trans.White|75.0
+2385|#BB5398|Rhodamine Red|31.3|Purple|18.7|Trans.White|50.0
+2405|#A92581|Rhodamine Red|60.6|Purple|36.4|Black|3.0
+2415|#9E247B|Rhodamine Red|58.8|Purple|35.3|Black|5.9
+2425|#8A2666|Rhodamine Red|55.6|Purple|33.3|Black|11.1
+2562|#C9AFCF|Purple|10.2|Violet|2.3|Trans.White|87.5
+2572|#B688B7|Purple|20.3|Violet|4.7|Trans.White|75.0
+2582|#98579B|Purple|40.6|Violet|9.4|Trans.White|50.0
+2602|#802D82|Purple|78.8|Violet|18.2|Black|3.0
+2612|#762C7C|Purple|72.2|Violet|16.7|Black|11.1
+2622|#632862|Purple|59.1|Violet|13.6|Black|27.3
+2563|#C3A8CB|Rubine Red|6.3|Violet|6.3|Trans.White|87.4
+2573|#AD8CBB|Rubine Red|12.5|Violet|12.5|Trans.White|75.0
+2583|#9968A4|Rubine Red|25.0|Violet|25.0|Trans.White|50.0
+2603|#743182|Rubine Red|48.5|Violet|48.5|Black|3.0
+2613|#6B2F75|Rubine Red|47.1|Violet|47.1|Black|5.8
+2623|#612C69|Rubine Red|44.4|Violet|44.4|Black|11.2
+2567|#B69BC4|Rubine Red|3.9|Violet|8.6|Trans.White|87.5
+2577|#A487BA|Rubine Red|7.8|Violet|17.2|Trans.White|75.0
+2587|#845FA1|Rubine Red|15.6|Violet|34.4|Trans.White|50.0
+2607|#5B2E7E|Rubine Red|30.3|Violet|66.7|Black|3.0
+2617|#552B75|Rubine Red|29.4|Violet|64.7|Black|5.9
+2627|#482960|Rubine Red|27.8|Violet|61.1|Black|11.1
+2705|#A1A1CC|Violet|9.4|Process Blue|3.1|Trans.White|87.5
+2715|#8381BA|Violet|18.7|Process Blue|6.3|Trans.White|75.0
+2725|#63599E|Violet|37.5|Process Blue|12.5|Trans.White|50.0
+2745|#362D72|Violet|72.7|Process Blue|24.3|Black|3.0
+2755|#322B6A|Violet|70.6|Process Blue|23.5|Black|5.9
+2765|#2A2853|Violet|66.7|Process Blue|22.2|Black|11.1
+2706|#C6D3E9|Violet|1.6|Reflex Blue|1.6|Trans.White|96.8
+2716|#9CABD4|Violet|6.3|Reflex Blue|6.3|Trans.White|87.4
+2726|#5166AB|Violet|25.0|Reflex Blue|25.0|Trans.White|50.0
+2746|#2F3F90|Violet|48.5|Reflex Blue|48.5|Black|3.0
+2756|#2D3881|Violet|44.4|Reflex Blue|44.4|Black|11.2
+2766|#282A55|Violet|40.0|Reflex Blue|40.0|Black|20.0
+2708|#B6C8E4|Violet|0.8|Reflex Blue|2.3|Trans.White|96.9
+2718|#7489C1|Violet|6.2|Reflex Blue|18.8|Trans.White|75.0
+2728|#4061A6|Violet|12.5|Reflex Blue|37.5|Trans.White|50.0
+2748|#33367C|Violet|23.5|Reflex Blue|70.6|Black|5.9
+2758|#2E3066|Violet|22.2|Reflex Blue|66.7|Black|11.1
+2768|#292A4A|Violet|20.0|Reflex Blue|60.0|Black|20.0
+2975|#A5D7E3|Reflex Blue|0.6|Process Blue|5.7|Trans.White|93.7
+2985|#60C2E0|Reflex Blue|2.3|Process Blue|22.7|Trans.White|75.0
+2995|#00ADE6|Reflex Blue|4.7|Process Blue|45.3|Trans.White|50.0
+3015|#006DA3|Reflex Blue|9.1|Process Blue|87.9|Black|3.0
+3025|#00597A|Reflex Blue|8.3|Process Blue|80.6|Black|11.1
+3035|#004357|Reflex Blue|7.5|Process Blue|72.5|Black|20.0
+2905|#92CCEA|Reflex Blue|2.3|Process Blue|3.9|Trans.White|93.8
+2915|#72B7E2|Reflex Blue|4.7|Process Blue|7.8|Trans.White|87.5
+2925|#1596D1|Reflex Blue|9.4|Process Blue|15.6|Trans.White|75.0
+2945|#005E98|Reflex Blue|36.4|Process Blue|60.6|Black|3.0
+2955|#164469|Reflex Blue|33.3|Process Blue|55.6|Black|11.1
+2965|#20344B|Reflex Blue|30.0|Process Blue|50.0|Black|20.0
+3105|#95CFD8|Process Blue|8.6|Green|3.9|Trans.White|87.5
+3115|#6BC1CF|Process Blue|17.2|Green|7.8|Trans.White|75.0
+3125|#00AAC3|Process Blue|34.4|Green|15.6|Trans.White|50.0
+3145|#007D91|Process Blue|66.7|Green|30.3|Black|3.0
+3155|#006C7C|Process Blue|64.7|Green|29.4|Black|5.9
+3165|#005760|Process Blue|61.1|Green|27.8|Black|11.1
+3242|#9FD2CB|Process Blue|3.1|Green|9.4|Trans.White|87.5
+3252|#95CEC7|Process Blue|6.3|Green|18.7|Trans.White|75.0
+3262|#4AB7AE|Process Blue|12.5|Green|37.5|Trans.White|50.0
+3282|#009185|Process Blue|24.3|Green|72.7|Black|3.0
+3292|#006759|Process Blue|22.2|Green|66.7|Black|11.1
+3302|#1F584B|Process Blue|20.0|Green|60.0|Black|20.0
+3245|#96CDBF|Process Blue|1.6|Green|10.9|Trans.White|87.5
+3255|#8CC9BF|Process Blue|3.1|Green|21.9|Trans.White|75.0
+3265|#5DBAA9|Process Blue|6.2|Green|43.8|Trans.White|50.0
+3285|#00A389|Process Blue|12.1|Green|84.9|Black|3.0
+3295|#00836B|Process Blue|11.8|Green|82.3|Black|5.9
+3305|#1A5243|Process Blue|10.0|Green|70.0|Black|20.0
+3298|#00755F|Yellow|17.1|Process Blue|74.3|Black|8.6
+3288|#008E74|Yellow|18.2|Process Blue|78.8|Black|3.0
+3248|#96D0C8|Yellow|2.3|Process Blue|10.2|Trans.White|87.5
+3268|#1CAF94|Yellow|9.4|Process Blue|40.6|Trans.White|50.0
+3258|#81C7B9|Yellow|4.7|Process Blue|20.3|Trans.White|75.0
+3308|#17493C|Yellow|14.3|Process Blue|61.9|Black|23.8
+3375|#B1D7C4|Yellow|0.8|Green|11.7|Trans.White|87.5
+3385|#A2D1BE|Yellow|1.6|Green|23.4|Trans.White|75.0
+3395|#72BF9D|Yellow|3.1|Green|46.9|Trans.White|50.0
+3415|#00845A|Yellow|5.9|Green|88.2|Black|5.9
+3425|#1C704D|Yellow|5.6|Green|83.3|Black|11.1
+3435|#24543D|Yellow|5.0|Green|75.0|Black|20.0
+3935|#F5E97B|Yellow|9.08|Process Blue|0.07|Trans.White|90.85
+3945|#F4E42C|Yellow|34.7|Process Blue|0.3|Trans.White|65.0
+3955|#F3E200|Yellow|69.2|Process Blue|0.5|Trans.White|30.3
+3975|#BAA905|Yellow|96.2|Process Blue|0.8|Black|3.0
+3985|#988815|Yellow|90.8|Process Blue|0.7|Black|8.5
+3995|#62571D|Yellow|79.5|Process Blue|0.6|Black|19.9
+4485|#645426|Yellow|65.9|Rubine Red|6.8|Black|27.3
+4625|#553B30|Yellow|40.9|Warm Red|31.8|Black|27.3
+4695|#5A3624|Yellow|36.4|Rubine Red|36.4|Black|27.2
+4975|#452B29|Warm Red|59.1|Process Blue|13.6|Black|27.3
+5115|#552D41|Rubine Red|59.1|Process Blue|13.6|Black|27.3
+5185|#493140|Warm Red|45.4|Reflex Blue|27.3|Black|27.3
+5255|#2B2338|Violet|54.5|Process Blue|18.2|Black|27.3
+5395|#202B34|Yellow|9.1|Reflex Blue|63.6|Black|27.3
+5473|#16666F|Process Blue|36.4|Black|13.6|Trans.White|50.0
+5483|#508E96|Process Blue|18.2|Black|6.8|Trans.White|75.0
+5493|#7BADB6|Process Blue|9.1|Black|3.4|Trans.White|87.5
+5503|#92BDC1|Process Blue|4.5|Black|1.7|Trans.White|93.8
+5513|#ACCDD1|Process Blue|2.3|Black|0.8|Trans.White|96.9
+5523|#C3DADB|Process Blue|1.1|Black|0.4|Trans.White|98.5
+5535|#273B33|Warm Red|4.5|Green|68.2|Black|27.3
+5605|#26392D|Yellow|36.4|Reflex Blue|36.4|Black|27.2
+5743|#45522E|Yellow|54.5|Reflex Blue|18.2|Black|27.3
+5747|#414823|Yellow|54.5|Green|18.2|Black|27.3
+7401|#F8E9BE|Yellow|1.04|Red 032|0.36|Trans.White|98.6
+7404|#FADA46|Yellow|49.2|Rubine Red|1.6|Trans.White|49.2
+7405|#F3D01C|Yellow|97.7|Warm Red|1.5|Black|0.8
+7408|#F3BA16|Yellow|93.5|Warm Red|5.8|Black|0.7
+7409|#F2B715|Yellow|39.0|Rubine Red|4.4|Trans.White|56.6
+7412|#CF7E24|Orange 021|21.0|Trans.White|76.5|Black|2.5
+7414|#BA6A23|Orange 021|49.3|Trans.White|44.5|Black|6.2
+7416|#E17152|Yellow|16.7|Rubine Red|16.7|Trans.White|66.6
+7417|#DA573C|Yellow|25.0|Rubine Red|25.0|Trans.White|50.0
+7419|#AD5463|Warm Red|40.6|Process Blue|9.4|Trans.White|50.0
+7421|#6D2439|Yellow|8.0|RubinRed|75.0|Black|17.0
+7422|#F2D9DE|Red 032|1.93|Black|0.07|Trans.White|98.0
+7427|#A12C36|Yellow|22.0|Rubine Red|73.0|Black|5.0
+7436|#EBD8E4|Purple|1.4|Black|0.1|Trans.White|98.5
+7437|#D0AFCE|Rubine Red|4.5|Green|2.3|Trans.White|93.2
+7438|#C899C1|Purple|11.8|Black|0.7|Trans.White|87.5
+7441|#9C6BA8|Purple|26.0|Green|7.3|Trans.White|66.7
+7442|#854893|Purple|38.2|Violet|19.7|Trans.White|42.1
+7444|#B8BBDA|Rubine Red|3.1|Process Blue|3.1|Trans.White|93.8
+7446|#918FC2|Rubine Red|6.6|Reflex Blue|6.0|Trans.White|87.4
+7447|#5E4B84|Violet|19.2|Black|6.6|Trans.White|74.2
+7449|#3F2537|Rubine Red|50.0|Process Blue|18.5|Black|31.5
+7451|#9AB1D7|Violet|1.4|Reflex Blue|4.2|Trans.White|94.4
+7452|#8A9BCA|Violet|6.2|Reflex Blue|6.8|Trans.White|87.0
+7453|#8BAAD4|Blue072|10.0|Black|0.5|Trans.White|89.5
+7465|#76C2B1|Yellow|2.0|Process Blue|10.5|Trans.White|87.5
+7466|#00AEB3|Process Blue|16.7|Green|16.7|Trans.White|66.6
+7467|#00A6B5|Process Blue|25.0|Green|25.0|Trans.White|50.0
+7470|#005D6F|Yellow|10.0|Reflex Blue|30.0|Trans.White|60.0
+7471|#A9D3CF|Process Blue|1.7|Green|7.4|Trans.White|90.9
+7478|#BEDAC5|Yellow|0.8|Green|5.5|Trans.White|93.7
+7479|#82BF8C|Yellow|6.2|Green|27.1|Trans.White|66.7
+7480|#51B17C|Yellow|6.3|Green|43.7|Trans.White|50.0
+7481|#33AA66|Yellow|9.4|Green|40.6|Trans.White|50.0
+7482|#00A25A|Yellow|18.8|Process Blue|31.2|Trans.White|50.0
+7484|#135B42|Yellow|5.2|Green|79.0|Black|15.8
+7486|#C4D899|Yellow|8.6|Process Blue|3.9|Trans.White|87.5
+7487|#A9CB77|Yellow|12.5|Green|12.5|Trans.White|75.0
+7488|#92BF55|Yellow|25.0|Green|25.0|Trans.White|50.0
+7490|#769B3D|Yellow|32.0|Reflex Blue|12.0|Trans.White|56.0
+7496|#788920|Yellow|66.7|Green|22.2|Black|11.1
+7499|#F5E9BD|Yellow|1.3|Rubine Red|0.2|Trans.White|98.5
+7506|#F2DBB3|Yellow|2.2|Rubine Red|0.8|Trans.White|97.0
+7507|#F4D1A1|Yellow|4.2|Warm Red|1.5|Trans.White|94.3
+7527|#DCD6C1|Yellow|0.5|Black|1.0|Trans.White|98.5
+7528|#CABFAD|Orange 021|0.7|Black|2.3|Trans.White|97.0
+7529|#BFB19F|Orange 021|1.4|Black|4.9|Trans.White|93.7
+7530|#AD9F8A|Orange 021|2.8|Black|9.7|Trans.White|87.5
+7531|#897863|Orange 021|5.6|Black|19.4|Trans.White|75.0
+7532|#6C5E4B|Orange 021|11.2|Black|38.8|Trans.White|50.0
+7533|#493B29|Orange 021|16.9|Black|58.1|Trans.White|25.0
+7534|#D8D3BF|Yellow|0.9|Black|2.1|Trans.White|97.0
+7535|#BEB7A0|Yellow|1.9|Black|4.4|Trans.White|93.7
+7536|#ADA589|Yellow|3.7|Black|8.8|Trans.White|87.5
+7537|#ABB1A1|Green|1.5|Black|2.5|Trans.White|96.0
+7538|#989F8F|Yellow|4.7|Black|7.8|Trans.White|87.5
+7539|#929790|Yellow|0.5|Black|1.0|Trans.White|98.5
+7543|#98A5AE|Reflex Blue|2.9|Black|3.4|Trans.White|93.7
+7544|#788995|Reflex Blue|5.7|Black|6.8|Trans.White|87.5
+7545|#3D5265|Reflex Blue|11.5|Black|13.5|Trans.White|75.0
+7546|#2C3C4C|Reflex Blue|23.0|Black|27.0|Trans.White|50.0
+7547|#1D232E|Reflex Blue|34.5|Black|40.5|Trans.White|25.0
+7758|#D4C304|Yellow 012|36.1|Black|1.72|Trans.White|62.18
+8021|#9F8170|Orange 021|28.8|Red 032|7.2|p877|64.0
+8100|#937E96|Rhodamine Red|12.0|Purple|12.0|p877|76.0
+8201|#67899C|Blue 072|7.2|Process Blue|28.8|p877|64.0
+8321|#829778|Yellow 012|18.0|Green|18.0|p877|64.0
+Warm Gray 1|#DBD8D1|Red 032|0.03|Black|0.37|Trans.White|99.6
+Warm Gray 2|#CEC7BF|Red 032|0.08|Black|0.92|Trans.White|99.0
+Warm Gray 3|#BCB4AC|Red 032|0.17|Black|1.83|Trans.White|98.0
+Warm Gray 4|#B1AAA2|Red 032|0.26|Black|2.74|Trans.White|97.0
+Warm Gray 5|#ACA59C|Red 032|0.34|Black|3.66|Trans.White|96.0
+Warm Gray 6|#A2988F|Red 032|0.51|Black|5.49|Trans.White|94.0
+Warm Gray 7|#998C85|Red 032|0.68|Black|7.32|Trans.White|92.0
+Warm Gray 8|#90857B|Red 032|0.93|Black|10.07|Trans.White|89.0
+Warm Gray 9|#877A6E|Red 032|1.28|Black|13.72|Trans.White|85.0
+Warm Gray 10|#776A60|Red 032|1.53|Black|16.47|Trans.White|82.0
+Warm Gray 11|#6C6054|Red 032|1.87|Black|20.13|Trans.White|78.0
+Cool Gray 1|#DDDDDA|Blue 072|0.12|Black|0.28|Trans.White|99.6
+Cool Gray 2|#D6D6D2|Blue 072|0.3|Black|0.7|Trans.White|99.0
+Cool Gray 3|#CACAC7|Blue 072|0.6|Black|1.4|Trans.White|98.0
+Cool Gray 4|#B9B9B7|Blue 072|0.9|Black|2.1|Trans.White|97.0
+Cool Gray 5|#B3B3B0|Blue 072|1.2|Black|2.8|Trans.White|96.0
+Cool Gray 6|#AEAEAE|Blue 072|1.8|Black|4.2|Trans.White|94.0
+Cool Gray 7|#99999B|Blue 072|2.4|Black|5.6|Trans.White|92.0
+Cool Gray 8|#8F9092|Blue 072|3.3|Black|7.7|Trans.White|89.0
+Cool Gray 9|#7A7B7E|Blue 072|4.5|Black|10.5|Trans.White|85.0
+Cool Gray 10|#66676C|Blue 072|5.4|Black|12.6|Trans.White|82.0
+Cool Gray 11|#55565B|Blue 072|6.6|Black|15.4|Trans.White|78.0
+8020|#9A887B|Orange 021|19.2|Red 032|4.8|p877|76.0
+8022|#A87357|Orange 021|38.4|Red 032|9.6|p877|52.0
+8023|#AA6443|Orange 021|48.0|Red 032|12.0|p877|40.0
+8040|#95908D|Orange 021|6.0|Red 032|6.0|p877|88.0
+8041|#9C847C|Orange 021|12.0|Red 032|12.0|p877|76.0
+8042|#9E7B71|Orange 021|18.0|Red 032|18.0|p877|64.0
+8043|#A56E60|Orange 021|24.0|Red 032|24.0|p877|52.0
+8101|#926D93|Rhodamine Red|18.0|Purple|18.0|p877|64.0
+8102|#925F90|Rhodamine Red|24.0|Purple|24.0|p877|52.0
+8103|#914B8B|Rhodamine Red|30.0|Purple|30.0|p877|40.0
+8140|#877C97|Purple|19.2|Blue 072|4.8|p877|76.0
+8141|#807096|Purple|28.8|Blue 072|7.2|p877|64.0
+8142|#7A5F97|Purple|38.4|Blue 072|9.6|p877|52.0
+8143|#704E94|Purple|48.0|Blue 072|12.0|p877|40.0
+8160|#704E94|Purple|6.0|Blue 072|6.0|p877|88.0
+8161|#807F99|Purple|12.0|Blue 072|12.0|p877|76.0
+8162|#696399|Purple|24.0|Blue 072|24.0|p877|52.0
+8163|#5E549B|Purple|30.0|Blue 072|30.0|p877|40.0
+8180|#87909A|Blue 072|9.6|Process Blue|2.4|p877|88.0
+8181|#6A7F9D|Blue 072|28.8|Process Blue|7.2|p877|64.0
+8182|#53729F|Blue 072|38.4|Process Blue|9.6|p877|52.0
+8183|#3B64A1|Blue 072|48.0|Process Blue|12.0|p877|40.0
+8200|#798F9B|Blue 072|4.8|Process Blue|19.2|p877|76.0
+8202|#51829E|Blue 072|9.6|Process Blue|38.4|p877|52.0
+8203|#2C7AA1|Blue 072|12.0|Process Blue|48.0|p877|40.0
+8240|#869397|Process Blue|8.4|Green|3.6|p877|88.0
+8241|#668E98|Process Blue|25.2|Green|10.8|p877|64.0
+8242|#4E8C9A|Process Blue|33.6|Green|14.4|p877|52.0
+8243|#2B8799|Process Blue|42.0|Green|18.0|p877|40.0
+8260|#799093|Yellow 012|2.4|Process Blue|21.6|p877|76.0
+8261|#6A8E91|Yellow 012|3.6|Process Blue|32.4|p877|64.0
+8262|#52898C|Yellow 012|4.8|Process Blue|43.2|p877|52.0
+8263|#318486|Yellow 012|6.0|Process Blue|54.0|p877|40.0
+8300|#83968C|Yellow 012|4.8|Green|19.2|p877|76.0
+8301|#769684|Yellow 012|7.2|Green|28.8|p877|64.0
+8302|#68977C|Yellow 012|9.6|Green|38.4|p877|52.0
+8303|#559670|Yellow 012|12.0|Green|48.0|p877|40.0
+8320|#8D958D|Yellow 012|6.0|Green|6.0|p877|88.0
+8322|#7A986C|Yellow 012|24.0|Green|24.0|p877|52.0
+8323|#6C995A|Yellow 012|30.0|Green|30.0|p877|40.0
+8340|#8F967D|Yellow 012|19.2|Green|4.8|p877|76.0
+8341|#8D9770|Yellow 012|28.8|Green|7.2|p877|64.0
+8342|#8C9B60|Yellow 012|38.4|Green|9.6|p877|52.0
+8343|#879B4E|Yellow 012|48.0|Green|12.0|p877|40.0
+8380|#949387|Yellow 012|9.6|Orange 021|2.4|p877|88.0
+8381|#979279|Yellow 012|19.2|Orange 021|4.8|p877|76.0
+8382|#9C8F69|Yellow 012|28.8|Orange 021|7.2|p877|64.0
+8383|#A28D5B|Yellow 012|38.4|Orange 021|9.6|p877|52.0
+8420|#908D8D|Yellow 012|6.0|Rubine Red|6.0|p877|88.0
+8421|#828080|Red 032|7.2|Black|16.8|p877|76.0
+8422|#757171|Red 032|10.8|Black|25.2|p877|64.0
+8423|#67605F|Red 032|14.4|Black|33.6|p877|52.0
+2001|#F8E59A|Yellow 012|2.89|Orange 021|0.61|Trans.White|96.5
+2002|#F9E17D|Yellow 012|5.27|Orange 021|0.73|Trans.White|94.0
+2003|#F9E267|Yellow 012|6.71|Orange 021|0.55|Trans.White|92.74
+2004|#FBDD7A|Yellow 012|5.56|Orange 021|1.17|Trans.White|93.27
+2005|#FED880|Yellow 012|4.75|Orange 021|2.06|Trans.White|93.19
+2008|#EFC06E|Yellow 012|9.34|Rub. Red|2.05|Trans.White|88.61
+2009|#EFB661|Yellow 012|16.27|Rub. Red|3.58|Trans.White|80.15
+2011|#ED9B33|Yellow 012|26.37|Rub. Red|5.81|Trans.White|67.82
+2012|#EF9600|Yellow 012|54.68|Rub. Red|6.55|Trans.White|38.77
+2015| #F8CFA9|Orange 021|1.9|Black|0.1|Trans.White|98.0
+2017|#F8AD6D|Orange 021|8.64|Black|0.45|Trans.White|90.91
+2019|#D76B00|Orange 021|45.24|Black|2.35|Trans.White|52.41
+2020|#BE5400|Orange 021|71.3|Black|3.7|Trans.White|25.0
+2022|#ECB086|Orange 021|4.45|Rub. Red|1.55|Trans.White|94.0
+2023|#E9A374|Orange 021|7.57|Rub. Red|2.63|Trans.White|89.8
+2024|#E68E5E|Orange 021|12.21|Rub. Red|4.25|Trans.White|83.54
+2025|#E99D57|Orange 021|14.86|Bright Red|3.9|Trans.White|81.24
+2026|#E37B44|Orange 021|19.02|Rub. Red|6.62|Trans.White|74.36
+2027|#E06C42|Orange 021|16.46|Rub. Red|10.18|Trans.White|73.36
+2029|#E17662|Rub. Red|6.8|Orange 021|6.7|Trans.White|86.5
+2034|#DA472F|Rub. Red|18.95|Orange 021|18.68|Trans.White|62.37
+2036|#F8BED6|Pink|2.36|Bright Red|1.17|Trans.White|96.47
+5467|#233B37|Yellow|27.3|Reflex Blue|45.4|Black|27.3

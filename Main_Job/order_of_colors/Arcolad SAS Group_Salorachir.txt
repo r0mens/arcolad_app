@@ -1,0 +1,4 @@
+1.Yellow
+2.Pantone 7524
+4.Pantone 1795
+5.Black

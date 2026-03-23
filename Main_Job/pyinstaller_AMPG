@@ -1,0 +1,26 @@
+pyinstaller --onefile --windowed --icon=ampg.ico arcolad_app.py
+pyinstaller --onefile --windowed --icon=raindow48.ico ColorManager.py
+pyinstaller --onefile --add-data "Носильщик.png;." --add-data "Воин.png;." --add-data "Всадник.png;." --add-data "Летающий.png;." --add-data "Стрелок.png;." --add-data "Лекарь.png;." --add-data "Наёмник.png;." --add-data "Маг.png;." --add-data "faction_rating.db;." --windowed --icon=frackraiting.ico frack.py
+
+pyinstaller --onefile --windowed opit.py
+pyinstaller --onefile --windowed create_folders.py
+create_folders
+
+logging.info("Обычная информация")
+logging.warning("Что-то подозрительное")
+logging.error("Ошибка")
+logging.debug("Отладка")
+gs -dSAFER -dBATCH -dNOPAUSE -sDEVICE=tiffsep -r300 -sOutputFile="output/page_%d.tif" "Arcolad ARM Coffe 75% cocoa.pdf"
+gswin32c.exe -dSAFER -dBATCH -dNOPAUSE ^
+  -sDEVICE=tiffsep ^
+  -r300 ^
+  -sCompression=lzw ^
+  -dTextAlphaBits=4 ^
+  -dGraphicsAlphaBits=4 ^
+  -dNumRenderingThreads=4 ^
+  -dMaxBitmap=2000000000 ^
+  -sProcessColorModel=DeviceGray ^
+  -sColorConversionStrategy=Gray ^
+  -sOutputFile="output/page_%d.tif" ^
+  "Arcolad ARM Coffe 75% cocoa.pdf"
+

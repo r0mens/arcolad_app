@@ -1,0 +1,737 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"r",
+				"root"
+			],
+			[
+				"i",
+				"image"
+			],
+			[
+				"b",
+				"bind"
+			],
+			[
+				"du",
+				"dummy_command"
+			],
+			[
+				"c",
+				"command"
+			],
+			[
+				"крас",
+				"краске"
+			],
+			[
+				"bu",
+				"buttons_frame"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "arcolad_app.py",
+			"settings":
+			{
+				"buffer_size": 16238,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "job_entry_window.py",
+			"settings":
+			{
+				"buffer_size": 28087,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "offset_process.py",
+			"settings":
+			{
+				"buffer_size": 57064,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "database_handler.py",
+			"settings":
+			{
+				"buffer_size": 14686,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "ink_dropdown.py",
+			"settings":
+			{
+				"buffer_size": 1337,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/G/ColorSpotManager_MySQL/ColorManager.py",
+			"settings":
+			{
+				"buffer_size": 64417,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/D/Color_Manager_test/menu_bar.py",
+			"settings":
+			{
+				"buffer_size": 8198,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "Packages/C++/C Single File.sublime-build",
+	"build_system_choices":
+	[
+		[
+			[
+				[
+					"Packages/C++/C Single File.sublime-build",
+					""
+				],
+				[
+					"Packages/C++/C Single File.sublime-build",
+					"Run"
+				]
+			],
+			[
+				"Packages/C++/C Single File.sublime-build",
+				"Run"
+			]
+		],
+		[
+			[
+				[
+					"Packages/Python/Python.sublime-build",
+					""
+				],
+				[
+					"Packages/Python/Python.sublime-build",
+					"Syntax Check"
+				]
+			],
+			[
+				"Packages/Python/Python.sublime-build",
+				""
+			]
+		]
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"T",
+				"View: Toggle Menu"
+			],
+			[
+				"Togg",
+				"View: Toggle Side Bar"
+			],
+			[
+				"",
+				"Set Syntax: Python"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 157.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/D"
+	],
+	"file_history":
+	[
+		"/G/warehouse/warehouse_app.py",
+		"/D/Ampg_App_MySQL/Main_Job/database_handler.py",
+		"/G/ColorSpotManager_MySQL/dist/data_transfer/new_pantone_colors1.json",
+		"/G/ColorSpotManager_MySQL/dist/data_transfer/palettes.json",
+		"/G/ColorSpotManager_MySQL/dist/data_transfer/user.json",
+		"/G/ColorSpotManager_MySQL/dist/data_transfer/migration_mysql.py",
+		"/D/Color_Manager_test/ColorManager.py",
+		"/D/Color_Manager_test/entry_manager.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/ui_dialogs.py",
+		"/D/Color_Manager_test/ink_dropdown.py",
+		"/D/Color_Manager_test/database_handler.py",
+		"/G/MainAmpg/Main_Job/entry_manager.py",
+		"/G/GenCol/server_data.py",
+		"/I/ROMAN-PC/D/Загрузки с диска С/Package Control.sublime-package",
+		"/C/Users/Roman/AppData/Local/Temp/Rar$DIa2520.40920.rartemp/sublime.py",
+		"/C/Users/Roman/AppData/Roaming/Sublime Text 3/Packages/User/Package Control.sublime-settings",
+		"/C/Users/Roman/AppData/Roaming/Sublime Text 3/Packages/User/Package Control.user-ca-bundle",
+		"/C/Users/Roman/AppData/Roaming/Sublime Text 3/Packages/User/Preferences.sublime-settings",
+		"/I/ROMAN-PC/D/Pantone Color Manager/1.0.4/HaspQTDongle.dll",
+		"/G/GenCol/game.py",
+		"/G/GenCol/app.py",
+		"/D/Color_Manager_test/menu_bar.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/window_manager.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/menu_bar.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/ink_dropdown.py",
+		"/G/MainAmpg/Main_Job/ink_dropdown.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/database_handler.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/ColorManager.py",
+		"/C/Users/Roman/AppData/Local/Temp/Rar$DIa1324.4254.rartemp/PantoneCoated_v5_M2_sample_167colors_outOf_2396.cxf",
+		"/G/MainAmpg/Main_Job/ui_dialogs.py",
+		"/G/MainAmpg/Main_Job/ColorManager.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/tooltip.py",
+		"/D/winlibs-i686-posix-dwarf-gcc-10.5.0-mingw-w64msvcrt-11.0.1-r2/mingw32/lib/python3.9/tkinter/colorchooser.py",
+		"/D/winlibs-i686-posix-dwarf-gcc-15.2.0-mingw-w64ucrt-13.0.0-r5/mingw32/lib/python3.9/tkinter/colorchooser.py",
+		"/D/Color_Manager_test/logger_config.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/keyboard_for_text.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/number_keyboard_all.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/text_manager.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/text_keyboard_all.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/text_keyboard.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/number_keyboard_percent.py",
+		"/G/MainAmpg/Main_Job/Color_Manager_test/number_keyboard.py",
+		"/G/MainAmpg/Main_Job/database_handler.py",
+		"/G/MainAmpg/Main_Job/database_handler_manager.py",
+		"/D/Color_Manager_test/color_lab.py",
+		"/C/Program Files/Sublime Text 3/Packages/Default.sublime-package",
+		"/D/Color_Manager_test/login_password.py",
+		"/G/MainAmpg/Main_Job/number_keyboard.py",
+		"/D/ColorManagerToch/ColorSpotManager/text_keyboard.py",
+		"/G/MainAmpg/Main_Job/ColorSpot/ColorManager.py",
+		"/D/ColorSpotManager_SQLite/ColorManager.py"
+	],
+	"find":
+	{
+		"height": 43.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"        ",
+			"text_keyboard_all",
+			"C:\\Users\\Roman\\Desktop\\Job_2025\\",
+			"E:",
+			"canvas_right",
+			"self.entry_density",
+			"_var",
+			"py",
+			"\")\n",
+			"logging",
+			"logger",
+			"logging",
+			"place_forget()",
+			"select_suggestion",
+			"show_suggestions",
+			"handle_selection",
+			"text_keyboard",
+			"open_text_keyboard_for_entry1",
+			"handle_selection",
+			"text_keyboard",
+			"open_text_keyboard_for_entry1",
+			"active_base_entry",
+			"open_keyboard_text",
+			"entry_manager",
+			"text_manager",
+			"TextManager",
+			"calculate_ink_custom()",
+			"print",
+			"logging.info",
+			"print",
+			"show_suggestions",
+			"handle_selection",
+			"get_current_color_tooltip",
+			"open_color_info_window",
+			"self.open_color_info_window"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"",
+			"logger",
+			"logging.info",
+			"get_component_tooltip"
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "arcolad_app.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 16238,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "bookmark",
+								"regions":
+								[
+									[
+										13784,
+										13784
+									]
+								],
+								"scope": "bookmarks"
+							}
+						},
+						"selection":
+						[
+							[
+								1730,
+								1730
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 702.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "job_entry_window.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 28087,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 8571.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "offset_process.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 57064,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "bookmark",
+								"regions":
+								[
+									[
+										1132,
+										1132
+									],
+									[
+										1282,
+										1282
+									],
+									[
+										12328,
+										12328
+									],
+									[
+										12380,
+										12380
+									],
+									[
+										12896,
+										12896
+									],
+									[
+										13487,
+										13487
+									],
+									[
+										14003,
+										14003
+									],
+									[
+										14600,
+										14600
+									],
+									[
+										15123,
+										15123
+									],
+									[
+										15720,
+										15720
+									],
+									[
+										16246,
+										16246
+									],
+									[
+										16845,
+										16845
+									],
+									[
+										17371,
+										17371
+									],
+									[
+										17953,
+										17953
+									],
+									[
+										18471,
+										18471
+									],
+									[
+										18985,
+										18985
+									],
+									[
+										19499,
+										19499
+									],
+									[
+										20001,
+										20001
+									],
+									[
+										20512,
+										20512
+									],
+									[
+										21886,
+										21886
+									],
+									[
+										22393,
+										22393
+									],
+									[
+										23052,
+										23052
+									],
+									[
+										23552,
+										23552
+									],
+									[
+										25945,
+										25945
+									],
+									[
+										26276,
+										26276
+									]
+								],
+								"scope": "bookmarks"
+							}
+						},
+						"selection":
+						[
+							[
+								20035,
+								20035
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 5847.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"type": "text"
+				},
+				{
+					"buffer": 3,
+					"file": "database_handler.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 14686,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								14571,
+								14571
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 5668.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 3,
+					"type": "text"
+				},
+				{
+					"buffer": 4,
+					"file": "ink_dropdown.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1337,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1100,
+								1100
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 627.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 4,
+					"type": "text"
+				},
+				{
+					"buffer": 5,
+					"file": "/G/ColorSpotManager_MySQL/ColorManager.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 64417,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 855.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 6,
+					"type": "text"
+				},
+				{
+					"buffer": 6,
+					"file": "/D/Color_Manager_test/menu_bar.py",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 8198,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1539.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 5,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 43.0
+	},
+	"input":
+	{
+		"height": 43.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.exec":
+	{
+		"height": 246.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "Packages/Python/Python.sublime-build",
+	"project": "main_job.sublime-project",
+	"replace":
+	{
+		"height": 82.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"untitled"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 150.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

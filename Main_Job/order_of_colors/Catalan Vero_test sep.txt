@@ -1,0 +1,6 @@
+1.White-1
+2.Cyan
+3.Yellow
+4.Magenta
+5.Black
++2прогон White-2

@@ -1,0 +1,205 @@
+name,hex_code,base_color1,percent_color1,base_color2,percent_color2
+100,#FCEA76,Yellow,3.1,Trans.White,96.9
+101,#FCE85F,Yellow,12.5,Trans.White,87.5
+102,#FEE500,Yellow,50.0,Trans.White,50.0
+103,#D0BC00,Yellow,98.5,Black,1.5
+104,#BBA30D,Yellow,94.1,Black,5.9
+105,#998730,Yellow,80.0,Black,20.0
+109,#F8D500,Yellow,98.5,Warm Red,1.5
+116,#F5CB08,Yellow,97.0,Warm Red,3.0
+123,#F2C541,Yellow,93.8,Warm Red,6.2
+130,#EDAC1A,Yellow,93.8,Rubine Red,6.2
+137,#EAA124,Yellow,87.5,Warm Red,12.5
+144,#EA961C,Yellow,87.5,Rubine Red,12.5
+151,#E88D21,Yellow,75.0,Warm Red,25.0
+158,#E47E1A,Yellow,75.0,Rubine Red,25.0
+165,#E37828,Yellow,50.0,Warm Red,50.0
+172,#E06E37,Yellow,25.0,Warm Red,75.0
+176,#EDB9B4,Warm Red,6.3,Trans.White,93.7
+177,#E7948A,Warm Red,25.0,Trans.White,75.0
+178,#E27865,Warm Red,50.0,Trans.White,50.0
+179,#DD5143,Warm Red,98.5,Black,1.5
+180,#C1433C,Warm Red,94.1,Black,5.9
+181,#80352F,Warm Red,80.0,Black,20.0
+185,#D93740,Warm Red,75.0,Rubine Red,25.0
+192,#DB3B50,Warm Red,62.5,Rubine Red,37.5
+199,#D82949,Yellow,25.0,Rubine Red,75.0
+206,#D82455,Yellow,12.5,Rubine Red,87.5
+213,#DB3E79,Warm Red,25.0,Rhodamine Red,75.0
+217,#E8BAD2,Rubine Red,3.1,Trans.White,96.9
+218,#DD81AF,Rubine Red,25.0,Trans.White,75.0
+219,#D73786,Rubine Red,50.0,Trans.White,50.0
+220,#AE2359,Rubine Red,97.0,Black,3.0
+221,#9C2452,Rubine Red,94.1,Black,5.9
+222,#732444,Rubine Red,80.0,Black,20.0
+226,#D70C7A,Rubine Red,37.5,Rhodamine Red,62.5
+230,#E6AECB,Rhodamine Red,6.2,Trans.White,93.8
+231,#DC8AB6,Rhodamine Red,25.0,Trans.White,75.0
+232,#D576AA,Rhodamine Red,50.0,Trans.White,50.0
+233,#C3167C,Rhodamine Red,98.5,Black,1.5
+234,#A41A67,Rhodamine Red,94.1,Black,5.9
+235,#8B1E56,Rhodamine Red,88.9,Black,11.1
+239,#C55A9D,Rhodamine Red,81.3,Purple,18.7
+246,#B04590,Rhodamine Red,43.8,Purple,56.2
+250,#E0C2D9,Purple,3.1,Trans.White,96.9
+251,#CCA5C9,Purple,12.5,Trans.White,87.5
+252,#B876AC,Purple,50.0,Trans.White,50.0
+253,#9E3A8A,Purple,98.5,Black,1.5
+254,#942D83,Purple,94.1,Black,5.9
+255,#762D6A,Purple,80.0,Black,20.0
+259,#7A327E,Rubine Red,75.0,Process Blue,25.0
+266,#6A4593,Purple,75.0,Reflex Blue,25.0
+273,#343175,Rubine Red,50.0,Reflex Blue,50.0
+277,#A9C7E5,Reflex Blue,3.1,Trans.White,96.9
+278,#91B7DE,Reflex Blue,6.2,Trans.White,93.8
+279,#5C8DC6,Reflex Blue,25.0,Trans.White,75.0
+280,#223A76,Reflex Blue,94.1,Black,5.9
+281,#23356B,Reflex Blue,88.9,Black,11.1
+282,#252849,Reflex Blue,80.0,Black,20.0
+286,#24509A,Reflex Blue,75.0,Process Blue,25.0
+293,#1B5196,Reflex Blue,50.0,Process Blue,50.0
+300,#006CB4,Reflex Blue,18.7,Process Blue,81.3
+304,#A6D6DE,Process Blue,3.1,Trans.White,96.9
+305,#73C6DC,Process Blue,12.5,Trans.White,87.5
+306,#00B3DB,Process Blue,25.0,Trans.White,75.0
+307,#0076AE,Process Blue,98.5,Black,1.5
+308,#006287,Process Blue,94.1,Black,5.9
+309,#004252,Process Blue,80.0,Black,20.0
+313,#0098C7,Process Blue,81.3,Green,18.7
+320,#00A1AA,Process Blue,50.0,Green,50.0
+327,#00907D,Yellow,12.5,Process Blue,87.5
+331,#BDDDD2,Green,3.1,Trans.White,96.9
+332,#B1D8CC,Green,6.2,Trans.White,93.8
+333,#8AC9B9,Green,25.0,Trans.White,75.0
+334,#009A6E,Green,98.5,Black,1.5
+335,#00805E,Green,94.1,Black,5.9
+336,#00694E,Green,88.9,Black,11.1
+340,#009E69,Yellow,25.0,Process Blue,75.0
+347,#00A351,Yellow,37.5,Process Blue,62.5
+354,#3DAA4B,Yellow,18.8,Green,81.2
+361,#56AF40,Yellow,62.5,Process Blue,37.5
+368,#7CB82F,Yellow,75.0,Process Blue,25.0
+375,#A9C833,Yellow,75.0,Green,25.0
+382,#C6D219,Yellow,93.7,Process Blue,6.3
+389,#CFD641,Yellow,93.8,Green,6.2
+396,#E6DD01,Yellow,97.0,Green,3.0
+400,#C6C0B6,Black,1.5,Trans.White,98.5
+401,#ADA89F,Black,3.0,Trans.White,97.0
+402,#9C958C,Black,6.2,Trans.White,93.8
+403,#888178,Black,12.5,Trans.White,87.5
+404,#746D65,Black,25.0,Trans.White,75.0
+405,#625B54,Black,50.0,Trans.White,50.0
+412,#3A3431,Rubine Red,12.5,Black,87.5
+419,#242721,Green,25.0,Black,75.0
+426,#25282B,Reflex Blue,25.0,Black,75.0
+433,#282E36,Reflex Blue,37.5,Black,62.5
+438,#554848,Warm Red,37.5,Green,62.5
+445,#555F60,Warm Red,25.0,Green,75.0
+485,#DC4234,Yellow,50.0,Rubine Red,50.0
+492,#8E4344,Warm Red,81.3,Process Blue,18.7
+499,#7B4744,Warm Red,62.5,Green,37.5
+506,#7D404E,Warm Red,81.3,Reflex Blue,18.7
+513,#983B90,Rhodamine Red,75.0,Green,25.0
+520,#6A3274,Rubine Red,62.5,Green,37.5
+527,#7B3F92,Purple,78.1,Green,21.9
+534,#2C4068,Rubine Red,37.5,Green,62.5
+541,#154B75,Yellow,12.5,Reflex Blue,87.5
+548,#004455,Yellow,25.0,Reflex Blue,75.0
+555,#3A7050,Yellow,50.0,Reflex Blue,50.0
+562,#167565,Warm Red,9.4,Green,90.6
+569,#008F75,Warm Red,6.2,Green,93.8
+576,#779B3D,Yellow,75.0,Reflex Blue,25.0
+583,#B7BE16,Yellow,93.7,Reflex Blue,6.3
+627,#203E35,Green,72.7,Black,27.3
+690,#642541,Rhodamine Red,72.7,Black,27.3
+1235,#EEAD1A,Yellow,90.6,Warm Red,9.4
+1375,#E99C34,Yellow,81.3,Warm Red,18.7
+1485,#EFB670,Orange 021,12.5,Trans.White,87.5
+1495,#EBA149,Orange 021,25.0,Trans.White,75.0
+1505,#E78E2E,Orange 021,50.0,Trans.White,50.0
+1525,#CB6423,Orange 021,97.0,Black,3.0
+1535,#975222,Orange 021,88.9,Black,11.1
+1545,#643B1E,Orange 021,72.7,Black,27.3
+1585,#E58426,Yellow,56.2,Warm Red,43.8
+1655,#E17025,Yellow,37.5,Warm Red,62.5
+1788,#E27E8A,Warm Red,87.5,Rubine Red,12.5
+1767,#D63D36,Red 032,6.2,Trans.White,93.8
+1777,#CA3639,Red 032,25.0,Trans.White,75.0
+1787,#B4373C,Red 032,50.0,Trans.White,50.0
+1797,#A4383D,Red 032,98.5,Black,1.5
+1807,#7F2F2D,Red 032,94.1,Black,5.9
+1817,#683737,Red 032,72.7,Black,27.3
+1925,#DB3762,Warm Red,50.0,Rubine Red,50.0
+2395,#B7418F,Rhodamine Red,62.5,Purple,37.5
+2592,#8B438F,Purple,81.2,Violet,18.8
+2593,#813F8E,Rubine Red,50.0,Violet,50.0
+2597,#643385,Rubine Red,31.2,Violet,68.8
+2635,#C0B5D5,Violet,6.2,Trans.White,93.8
+2645,#A498C6,Violet,12.5,Trans.White,87.5
+2655,#8677B1,Violet,25.0,Trans.White,75.0
+2665,#6E5CA1,Violet,50.0,Trans.White,50.0
+2685,#42337E,Violet,97.0,Black,3.0
+2695,#312852,Violet,80.0,Black,20.0
+2735,#3B3380,Violet,75.0,Process Blue,25.0
+2736,#374393,Violet,50.0,Reflex Blue,50.0
+2707,#C6D8EC,Blue 072,3.1,Trans.White,96.9
+2717,#ABC1E1,Blue 072,6.2,Trans.White,93.8
+2727,#6582BE,Blue 072,25.0,Trans.White,75.0
+2747,#2B3E85,Blue 072,94.1,Black,5.9
+2757,#29366C,Blue 072,88.9,Black,11.1
+2767,#262C4A,Blue 072,72.7,Black,27.3
+2738,#353D8A,Violet,25.0,Reflex Blue,75.0
+3005,#0081C8,Reflex Blue,9.4,Process Blue,90.6
+2935,#0068AF,Reflex Blue,37.5,Process Blue,62.5
+3135,#009BBB,Process Blue,68.8,Green,31.2
+3272,#00A79F,Process Blue,25.0,Green,75.0
+3275,#00A890,Process Blue,12.5,Green,87.5
+3278,#00A17E,Yellow,18.7,Process Blue,81.3
+3405,#21AD7E,Yellow,6.2,Green,93.8
+3965,#ECDF00,Yellow,99.2,Process Blue,0.8
+5463,#1B2F34,Process Blue,72.7,Black,27.3
+7460,#0092C9,Process Blue,90.6,Green,9.4
+8003,#8B8075,p874,62.0,p877,38.0
+8062,#9F6D79,Red 032,48.0,p877,52.0
+8281,#709592,Green,36.0,p877,64.0
+Black 2,#383624,Yellow,30.0,Black,70.0
+Black 3,#262D26,Green,37.5,Black,62.5
+Black 4,#383127,Orange 021,22.5,Black,77.5
+Black 5,#423238,Rubine Red,30.0,Black,70.0
+Black 6,#20272C,Reflex Blue,46.0,Black,54.0
+Black 7,#363432,p877,20.0,Black,80.0
+8002,#8B847C,p874,50.0,p877,50.0
+8004,#897A69,p874,75.0,p877,25.0
+8005,#87715A,p874,88.0,p877,12.0
+8060,#99858D,Red 032,24.0,p877,76.0
+8061,#9B7983,Red 032,36.0,p877,64.0
+8063,#A45F6C,Red 032,60.0,p877,40.0
+8080,#958896,Rhodamine Red,12.0,p877,88.0
+8081,#9A718F,Rhodamine Red,36.0,p877,64.0
+8082,#9C628B,Rhodamine Red,48.0,p877,52.0
+8083,#A04E85,Rhodamine Red,60.0,p877,40.0
+8120,#908898,Purple,12.0,p877,88.0
+8121,#8D7D96,Purple,24.0,p877,76.0
+8122,#896C93,Purple,36.0,p877,64.0
+8220,#758F9A,Process Blue,24.0,p877,76.0
+8221,#638C9D,Process Blue,36.0,p877,64.0
+8222,#4889A1,Process Blue,48.0,p877,52.0
+8223,#2382A1,Process Blue,60.0,p877,40.0
+8280,#7F9695,Green,24.0,p877,76.0
+8282,#5E958F,Green,48.0,p877,52.0
+8283,#41978D,Green,60.0,p877,40.0
+8360,#959778,Yellow 012,24.0,p877,76.0
+8361,#989869,Yellow 012,36.0,p877,64.0
+8362,#9D9A58,Yellow 012,48.0,p877,52.0
+8363,#A49C41,Yellow 012,60.0,p877,40.0
+8400,#868787,Black,12.0,p877,88.0
+8401,#7F7F7E,Black,24.0,p877,76.0
+8402,#6F6E6D,Black,36.0,p877,64.0
+8403,#605E5C,Black,48.0,p877,52.0
+2010,#FFAD00,Yellow 012,92.38,Orange 021,7.62
+2013,#FF9800,Yellow 012,82.57,Orange 021,17.43
+2016,#FFB673,Orange 021,6.37,Trans.White,93.63
+2018,#FF7500,Orange 021,44.26,Trans.White,55.74
+2021,#9D4815,Orange 021,93.03,Black,6.97
+2028,#DE5722,Orange 021,86.22,Rub. Red,13.78
+2035,#D6001C,Rub. Red,50.37,Orange 021,49.63

@@ -1,0 +1,532 @@
+[COL0]
+Name = Unknown
+RGB = 1 0 0
+
+[COL1]
+Name = Black
+RGB = 18 19 19
+
+[COL2]
+Name = Cyan
+RGB = 0 162 211
+
+[COL3]
+Name = Magenta
+RGB = 224 9 133
+
+[COL4]
+Name = Yellow
+RGB = 250 224 22
+
+[COL5]
+Name = Spot 1
+RGB = 204 255 255
+
+[COL6]
+Name = Spot 2
+RGB = 100 100 100
+
+[COL7]
+Name = Spot 3
+RGB = 153 174 193
+
+[COL8]
+Name = Spot 4
+RGB = 50 50 50
+
+[COL9]
+Name = Green
+RGB = 5 205 154
+
+[COL10]
+Name = PantoneBlue
+RGB = 0 0 153
+
+[COL11]
+Name = orange
+RGB = 255 102 0
+
+[COL12]
+Name = Warm Gray  7
+RGB = 204 153 153
+
+[COL13]
+Name = Gold
+RGB = 255 255 0
+
+[COL14]
+Name = Bronze
+RGB = 255 204 102
+
+[COL15]
+Name = PANTONE 877 C
+RGB = 212 201 205
+
+[COL16]
+Name = PANTONE 072 C
+RGB = 51 0 153
+
+[COL17]
+Name = PANTONE 7504 C
+RGB = 255 204 153
+
+[COL18]
+Name = VARNISH
+RGB = 255 255 255
+
+[COL19]
+Name = PANTONE 238 C
+RGB = 255 51 204
+
+[COL20]
+Name = PANTONE 221 C
+RGB = 204 0 102
+
+[COL21]
+Name = Process Blue
+RGB = 0 153 255
+
+[COL22]
+Name = RED 032 C
+RGB = 255 51 51
+
+[COL23]
+Name = Red
+RGB = 204 0 0
+
+[COL24]
+Name = PANTONE 2945 C
+RGB = 51 0 204
+
+[COL25]
+Name = PANTONE 1817 C
+RGB = 153 0 51
+
+[COL26]
+Name = PANTONE 194 C
+RGB = 255 51 102
+
+[COL27]
+Name = PANTONE 383 C
+RGB = 204 204 102
+
+[COL28]
+Name = PANTONE 5743 C
+RGB = 51 106 51
+
+[COL29]
+Name = Cool Grey  6
+RGB = 189 191 180
+
+[COL30]
+Name = PANTONE 285 C
+RGB = 0 102 204
+
+[COL31]
+Name = PANTONE 287 C
+RGB = 51 0 255
+
+[COL32]
+Name = PANTONE REF. BLUE
+RGB = 0 0 204
+
+[COL33]
+Name = PANTONE186 C
+RGB = 204 51 0
+
+[COL34]
+Name = PANTONE 286 C
+RGB = 51 0 255
+
+[COL35]
+Name = PANTONE Warm Gray2
+RGB = 255 255 255
+
+[COL36]
+Name = PANTONE 873 C
+RGB = 255 204 102
+
+[COL37]
+Name = PANTONE 2767 C
+RGB = 0 0 102
+
+[COL38]
+Name = PANTONE 273 C
+RGB = 51 0 102
+
+[COL39]
+Name = PANTONE 1795 C
+RGB = 204 51 51
+
+[COL40]
+Name = Cool Grey   11
+RGB = 204 255 255
+
+[COL41]
+Name = PANTONE 7483 C
+RGB = 51 153 0
+
+[COL42]
+Name = PANTONE 364 C
+RGB = 0 204 51
+
+[COL43]
+Name = PANTONE188 C
+RGB = 102 51 51
+
+[COL44]
+Name = pan4695+UV Blue
+RGB = 102 51 51
+
+[COL45]
+Name = PANTONE 4625 C
+RGB = 153 0 0
+
+[COL46]
+Name = UV
+RGB = 255 255 153
+
+[COL47]
+Name = IRIS
+RGB = 255 255 255
+
+[COL48]
+Name = PANTONE 4705 C
+RGB = 153 102 0
+
+[COL49]
+Name = PANTONE 294 C
+RGB = 51 0 204
+
+[COL50]
+Name = PANTONE 732 C
+RGB = 153 51 0
+
+[COL51]
+Name = PANTONE 354 C
+RGB = 0 204 0
+
+[COL52]
+Name = PANTONE 1535 C
+RGB = 204 51 0
+
+[COL53]
+Name = PANTONE 1525 C
+RGB = 255 51 0
+
+[COL54]
+Name = PANTONE 144 C
+RGB = 255 153 0
+
+[COL55]
+Name = PANTONE 251 C
+RGB = 102 51 102
+
+[COL56]
+Name = PANTONE 367 C
+RGB = 0 255 102
+
+[COL57]
+Name = PANTONE 8060 C
+RGB = 204 102 153
+
+[COL58]
+Name = PANTONE 4975 C
+RGB = 102 51 51
+
+[COL59]
+Name = PANTONE 349 C
+RGB = 0 102 51
+
+[COL60]
+Name = PANTONE 4635 C
+RGB = 204 51 0
+
+[COL61]
+Name = uv+yellow
+RGB = 255 255 102
+
+[COL62]
+Name = PANTONE 506 C
+RGB = 102 0 51
+
+[COL63]
+Name = PANTONE 469 C
+RGB = 167 51 51
+
+[COL64]
+Name = PANTONE 470 C
+RGB = 136 72 21
+
+[COL65]
+Name = White-1
+RGB = 255 255 255
+
+[COL66]
+Name = PANTONE 137 C
+RGB = 255 204 102
+
+[COL67]
+Name = PANTONE 8200 C
+RGB = 51 255 204
+
+[COL68]
+Name = PANTONE 476 C
+RGB = 102 51 51
+
+[COL69]
+Name = Rub.Red
+RGB = 204 0 0
+
+[COL70]
+Name = PANTONE 294 C
+RGB = 0 0 170
+
+[COL71]
+Name = PANTONE 289 C
+RGB = 0 51 102
+
+[COL72]
+Name = red (grand yerevan)
+RGB = 153 0 51
+
+[COL73]
+Name = PANTONE 1807 C
+RGB = 255 60 109
+
+[COL74]
+Name = Green Dark
+RGB = 0 153 0
+
+[COL75]
+Name = Yellow (Pittore)
+RGB = 255 255 153
+
+[COL76]
+Name = Warm Grey 2
+RGB = 255 255 204
+
+[COL77]
+Name = Trans.White
+RGB = 255 255 255
+
+[COL78]
+Name = PANTONE 199 C
+RGB = 204 51 35
+
+[COL79]
+Name = Varnish matt
+RGB = 213 241 217
+
+[COL80]
+Name = Arcolad fon
+RGB = 204 255 102
+
+[COL81]
+Name = PANTONE 2747 C
+RGB = 51 51 153
+
+[COL82]
+Name = PANTONE 1545 C
+RGB = 102 51 51
+
+[COL83]
+Name = PANTONE 2925 C
+RGB = 51 0 255
+
+[COL84]
+Name = PANTONE 429 C
+RGB = 159 158 198
+
+[COL85]
+Name = PANTONE 7473 C
+RGB = 51 204 51
+
+[COL86]
+Name = PANTONE 288 C
+RGB = 0 0 153
+
+[COL87]
+Name = Black-2 Fon
+RGB = 0 0 0
+
+[COL88]
+Name = PANTONE 202 C
+RGB = 204 51 102
+
+[COL89]
+Name = Black-1 Rastr
+RGB = 0 0 0
+
+[COL90]
+Name = Violet
+RGB = 102 0 153
+
+[COL91]
+Name = PANTONE 486 C
+RGB = 204 163 105
+
+[COL92]
+Name = PANTONE 4695 C
+RGB = 102 0 0
+
+[COL93]
+Name = PANTONE 5565 C
+RGB = 153 204 153
+
+[COL94]
+Name = PANTONE 694 C
+RGB = 204 153 204
+
+[COL95]
+Name = PANTONE 208 C
+RGB = 204 51 102
+
+[COL96]
+Name = Black-fon
+RGB = 0 0 0
+
+[COL97]
+Name = Lack
+RGB = 255 255 255
+
+[COL98]
+Name = PANTONE 421 C
+RGB = 153 153 153
+
+[COL99]
+Name = PANTONE 109 C
+RGB = 255 255 0
+
+[COL101]
+Name = Black -1
+RGB = 51 0 0
+
+[COL102]
+Name = White 50%
+RGB = 255 255 255
+
+[COL103]
+Name = PANTONE 716 C
+RGB = 255 112 12
+
+[COL104]
+Name = PANTONE 2757 C
+RGB = 0 51 153
+
+[COL105]
+Name = p2757+
+RGB = 51 0 153
+
+[COL106]
+Name = PANTONE 361 C
+RGB = 0 204 0
+
+[COL107]
+Name = PANTONE 470 C
+RGB = 255 82 26
+
+[COL108]
+Name = PANTONE 469 C
+RGB = 255 76 26
+
+[COL109]
+Name = PANTONE 4705 C
+RGB = 255 59 66
+
+[COL110]
+Name = PANTONE 4695 C
+RGB = 153 0 0
+
+[COL111]
+Name = White-2
+RGB = 255 255 255
+
+[COL112]
+Name = PANTONE 111 C
+RGB = 158 110 0
+
+[COL113]
+Name = PANTONE 506 C
+RGB = 153 0 102
+
+[COL114]
+Name = PANTONE 476 C
+RGB = 102 51 51
+
+[COL115]
+Name = PANTONE 7524 C
+RGB = 153 51 0
+
+[COL116]
+Name = Yellow gerb(arm)
+RGB = 255 204 0
+
+[COL117]
+Name = Red
+RGB = 204 0 51
+
+[COL118]
+Name = PANTONE 1795 C
+RGB = 255 15 64
+
+[COL119]
+Name = BLUE
+RGB = 0 51 153
+
+[COL120]
+Name = Yellow+Tr.White
+RGB = 255 255 102
+
+[COL121]
+Name = Braun
+RGB = 153 51 0
+
+[COL122]
+Name = Die Cut
+RGB = 0 0 0
+
+[COL123]
+Name = Black+UV Red
+RGB = 0 0 0
+
+[COL124]
+Name = Red +UV Blue
+RGB = 204 0 51
+
+[COL125]
+Name = PANTONE VIOLET C
+RGB = 51 51 153
+
+[COL126]
+Name = PANTONE Black C
+RGB = 0 0 0
+
+[COL127]
+Name = PANTONE Cool Gray 3
+RGB = 204 204 204
+
+[COL128]
+Name = PANTONE 655 C
+RGB = 51 0 102
+
+[COL129]
+Name = PANTONE 7705 C
+RGB = 51 153 255
+
+[COL130]
+Name = PANTONE 2955 C
+RGB = 0 0 101
+
+[COL131]
+Name = PANTONE 545 C
+RGB = 99 255 255
+
+[COL132]
+Name = PANTONE 117 C
+RGB = 172 203 50
+
+[COL133]
+Name = PANTONE Yellow 012 C
+RGB = 255 255 0
+
